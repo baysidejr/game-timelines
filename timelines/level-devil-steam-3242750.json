@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "game": {
+    "title": "Level Devil",
+    "steam": [
+      "3242750"
+    ]
+  },
+  "title": "Level Devil • A prank that got out of hand",
+  "introduction": "Level Devil began as a joke by one developer, Adam Corey, who wanted to trick his friends. It grew from a free browser game into a Steam release with a level editor and levels made by its own players.",
+  "chapters": [
+    {
+      "id": "a-joke-among-friends",
+      "title": "A joke among friends",
+      "events": [
+        {
+          "id": "a-trap-laid-for-friends",
+          "title": "A trap laid for friends",
+          "date": null,
+          "precision": "unknown",
+          "displayDate": "Date unknown",
+          "approximate": false,
+          "category": "development",
+          "featured": true,
+          "summary": "Adam Corey, known online as Unept, made the game to play a trick on his friends.",
+          "body": "Level Devil did not start as a business plan. Adam Corey made it as a joke, to surprise his friends with traps they could not see coming. He built it with Stencyl, a tool that lets people make games without writing code. An early prototype is still listed on his itch.io page, with a simple instruction: get to the door.",
+          "sources": [
+            {
+              "label": "Level Devil's Ascent – Confreaks & Geeks",
+              "url": "https://www.confreaksandgeeks.com/level-devils-ascent/"
+            },
+            {
+              "label": "What Web-First Games Get Right – Altar of Gaming",
+              "url": "https://altarofgaming.com/drive-mad-level-devil-vortellas-dress-up-what-web-first-games-get-right/"
+            },
+            {
+              "label": "Unept's profile – itch.io",
+              "url": "https://itch.io/profile/unept"
+            }
+          ]
+        },
+        {
+          "id": "the-browser-game-that-took-off",
+          "title": "The browser game that took off",
+          "date": "2023",
+          "precision": "year",
+          "displayDate": "2023",
+          "approximate": false,
+          "category": "release",
+          "featured": true,
+          "summary": "Level Devil appeared on the free games site Poki in 2023 and quickly became popular.",
+          "body": "The public first met Level Devil in a web browser, on the games site Poki. The goal was only to reach the exit door, while floors dropped away and buzzsaws appeared without warning. It passed one million likes on the site. Poki later counted more than three million upvotes and called it one of its most popular platform games.",
+          "sources": [
+            {
+              "label": "Level Devil – Poki",
+              "url": "https://poki.com/en/g/level-devil"
+            },
+            {
+              "label": "Level Devil's Ascent – Confreaks & Geeks",
+              "url": "https://www.confreaksandgeeks.com/level-devils-ascent/"
+            }
+          ]
+        },
+        {
+          "id": "hostile-yet-somehow-fair",
+          "title": "Hostile, yet somehow fair",
+          "date": "2023-12",
+          "precision": "month",
+          "displayDate": "Around December 2023",
+          "approximate": true,
+          "category": "community",
+          "featured": false,
+          "summary": "The newsletter The Pixel Prophet recommended the free game to its readers.",
+          "body": "Around the end of 2023, The Pixel Prophet picked Level Devil as one of its indie games. It found the game openly hostile, but fair once you accept the lesson in humility. It also called it fun and very hard to put down.",
+          "sources": [
+            {
+              "label": "The Pixel Prophet #06 – The Pixel Prophet",
+              "url": "https://pixelprophecy.substack.com/p/the-pixel-prophet-06"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "into-your-pocket",
+      "title": "Into your pocket",
+      "events": [
+        {
+          "id": "not-a-troll-game-honest",
+          "title": "Not a troll game, honest",
+          "date": "2024-02-11",
+          "precision": "day",
+          "displayDate": "February 11, 2024",
+          "approximate": false,
+          "category": "platform_release",
+          "featured": false,
+          "summary": "The game came to iPhone and iPad as Level Devil - NOT A Troll Game.",
+          "body": "GameFAQs dates the iPhone and iPad release to 11 February 2024. The new subtitle was a joke in itself, since tricking the player is the whole idea. Corey published it himself under the name Unept. An Android version belongs to the same early months of 2024.",
+          "sources": [
+            {
+              "label": "Level Devil - NOT A Troll Game release information – GameFAQs",
+              "url": "https://gamefaqs.gamespot.com/iphone/456199-level-devil-not-a-troll-game/data"
+            },
+            {
+              "label": "Level Devil: A Delightfully Deceptive Platformer – TapTap",
+              "url": "https://www.taptap.io/post/9327968"
+            }
+          ]
+        },
+        {
+          "id": "sixty-five-new-ways-to-lose",
+          "title": "Sixty-five new ways to lose",
+          "date": "2024-09",
+          "precision": "month",
+          "displayDate": "Around September 2024",
+          "approximate": true,
+          "category": "patch",
+          "featured": false,
+          "summary": "A large mobile update added 65 levels and a new boss level.",
+          "body": "In 2024 the mobile game received what Pocket Gamer called a massive update. It brought 65 more levels, along with a new boss level. The magazine warned its readers to expect more fits of rage.",
+          "sources": [
+            {
+              "label": "Level Devil adds 65 more levels – Pocket Gamer",
+              "url": "https://www.pocketgamer.com/level-devil/65-more-levels/"
+            }
+          ]
+        },
+        {
+          "id": "a-present-for-speedrunners",
+          "title": "A present for speedrunners",
+          "date": "2024-12-03",
+          "precision": "day",
+          "displayDate": "December 3, 2024",
+          "approximate": false,
+          "category": "patch",
+          "featured": false,
+          "summary": "Version 1.29 on iPhone and iPad added speedrun buttons and a secret level.",
+          "body": "Some players had more in mind than just surviving. Version 1.29 gave them speedrun buttons, and hid a secret level in the game. The notes also promised bug fixes, and cheerfully mentioned bugs that were not yet fixed.",
+          "sources": [
+            {
+              "label": "Level Devil - NOT A Troll Game, version history – App Store",
+              "url": "https://apps.apple.com/af/app/level-devil-not-a-troll-game/id6477413486"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-devil-comes-to-steam",
+      "title": "The devil comes to Steam",
+      "events": [
+        {
+          "id": "a-first-taste-of-the-pain",
+          "title": "A first taste of the pain",
+          "date": "2025-02-13",
+          "precision": "day",
+          "displayDate": "February 13, 2025",
+          "approximate": false,
+          "category": "release",
+          "featured": false,
+          "summary": "A free demo with 55 levels appeared on Steam, weeks before the full game.",
+          "body": "Steam players could first try Level Devil in a free demo. It held 55 of the nearly 200 levels planned for the full game. Its store page admitted that some people call the game unfair, and answered that it was fair-ish.",
+          "sources": [
+            {
+              "label": "Level Devil Demo – Steam",
+              "url": "https://store.steampowered.com/app/3479710/Level_Devil_Demo/"
+            }
+          ]
+        },
+        {
+          "id": "nearly-200-levels-on-pc",
+          "title": "Nearly 200 levels on PC",
+          "date": "2025-03-25",
+          "precision": "day",
+          "displayDate": "March 25, 2025",
+          "approximate": false,
+          "category": "platform_release",
+          "featured": true,
+          "summary": "Level Devil was released for Windows on Steam, with Unept as both developer and publisher.",
+          "body": "This is the version in your library. It launched with nearly 200 levels, and a store page that insisted the buzzsaws were nice ones. The first day had an unplanned trap: a bug kept some players from getting past the first Balls level. An attempted fix went out within hours, and more repairs followed three days later.",
+          "sources": [
+            {
+              "label": "Level Devil – Steam",
+              "url": "https://store.steampowered.com/app/3242750/Level_Devil/"
+            },
+            {
+              "label": "Level Devil – SteamDB",
+              "url": "https://steamdb.info/app/3242750/"
+            },
+            {
+              "label": "Level Devil – Metacritic",
+              "url": "https://www.metacritic.com/game/level-devil/"
+            },
+            {
+              "label": "Level Devil announcements – SteamRaw",
+              "url": "https://steamraw.com/app/3242750/level-devil"
+            }
+          ]
+        },
+        {
+          "id": "a-critic-enjoys-being-hated",
+          "title": "A critic enjoys being hated",
+          "date": "2025-04-11",
+          "precision": "day",
+          "displayDate": "April 11, 2025",
+          "approximate": false,
+          "category": "community",
+          "featured": false,
+          "summary": "Final Weapon reviewed the PC release and called it a devilishly good time.",
+          "body": "About two weeks after the Steam launch, the site Final Weapon published its review. The writer described Level Devil as a game that seems to hate you. The headline still promised a good time.",
+          "sources": [
+            {
+              "label": "Level Devil Review – Final Weapon",
+              "url": "https://finalweapon.net/2025/04/11/level-devil-review/"
+            }
+          ]
+        },
+        {
+          "id": "diagonals-change-everything",
+          "title": "Diagonals change everything",
+          "date": "2025-04-24",
+          "precision": "day",
+          "displayDate": "April 24, 2025",
+          "approximate": false,
+          "category": "patch",
+          "featured": false,
+          "summary": "Version 1.32 for iPhone and iPad brought diagonals, 35 levels and six more languages.",
+          "body": "The notes for this mobile update greeted the arrival of diagonals with mock amazement. There were 35 new levels, and a mini boss that was described as very easy. The game could now also be played in Chinese, Japanese, Spanish, Portuguese, French and German.",
+          "sources": [
+            {
+              "label": "Level Devil - NOT A Troll Game, version history – App Store",
+              "url": "https://apps.apple.com/us/app/level-devil-not-a-troll-game/id6477413486"
+            }
+          ]
+        },
+        {
+          "id": "one-man-against-the-copycats",
+          "title": "One man against the copycats",
+          "date": "2025-04",
+          "precision": "month",
+          "displayDate": "Around April 2025",
+          "approximate": true,
+          "category": "community",
+          "featured": true,
+          "summary": "On the Steam forum, Unept told players about his fight against pirated web versions.",
+          "body": "Success brought copies. When a player mentioned the game on another website, 4399, the developer replied in person on the Steam forum. He thanked them for the tip and said that he spends a lot of time fighting pirates. He was also glad to hear that the fans there love the game.",
+          "sources": [
+            {
+              "label": "Suggestions for this game! – Steam Community discussions",
+              "url": "https://steamcommunity.com/app/3242750/discussions/0/600776744827426909/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "players-become-the-devil",
+      "title": "Players become the devil",
+      "events": [
+        {
+          "id": "forty-more-reasons-to-weep",
+          "title": "Forty more reasons to weep",
+          "date": "2026-03",
+          "precision": "month",
+          "displayDate": "Around March 2026",
+          "approximate": true,
+          "category": "patch",
+          "featured": false,
+          "summary": "The third part of the game, Level Devil-est, was completed with 40 new levels.",
+          "body": "After a long wait, Unept announced that part three, called Level Devil-est, was complete. It added 40 levels, and the news post joked about how long they had taken. The Steam page now speaks of nearly 240 levels in all, up from nearly 200 at launch.",
+          "sources": [
+            {
+              "label": "Level Devil-est (part 3) is now complete – Steam News",
+              "url": "https://store.steampowered.com/news/app/3242750/view/531000582582829413"
+            },
+            {
+              "label": "Level Devil – Steam",
+              "url": "https://store.steampowered.com/app/3242750/Level_Devil/"
+            }
+          ]
+        },
+        {
+          "id": "now-you-can-be-cruel-too",
+          "title": "Now you can be cruel too",
+          "date": "2026-07-09",
+          "precision": "day",
+          "displayDate": "July 9, 2026",
+          "approximate": false,
+          "category": "patch",
+          "featured": true,
+          "summary": "A beta level editor on Steam let players build and share their own traps.",
+          "body": "With the level editor, the prank could be passed on. Players could make their own levels and send them to friends or enemies. Good ones might be featured, though the announcement made no guarantees. It was a beta version, with more tools and traps promised for later.",
+          "sources": [
+            {
+              "label": "New Level Editor [beta] – Steam News",
+              "url": "https://store.steampowered.com/news/app/3242750/view/699894448411122310"
+            }
+          ]
+        },
+        {
+          "id": "a-game-without-a-last-level",
+          "title": "A game without a last level",
+          "date": "2026-09-18",
+          "precision": "day",
+          "displayDate": "September 18, 2026",
+          "approximate": false,
+          "category": "patch",
+          "featured": true,
+          "summary": "Unept announced new portals, an Infinite Mode and a Creator Program on Steam.",
+          "body": "Infinite Mode serves up very hard levels made by other players, and there is always another one. New portals lead to still more levels. The Creator Program offers rewards to people who make videos about the game. The announcement noted that some players had become far too good at making others suffer.",
+          "sources": [
+            {
+              "label": "Level Devil official announcements – Steam Community",
+              "url": "https://steamcommunity.com/app/3242750/allnews/"
+            },
+            {
+              "label": "Level Devil announcements – SteamRaw",
+              "url": "https://steamraw.com/app/3242750/level-devil"
+            }
+          ]
+        },
+        {
+          "id": "prettier-tools-terrible-levels",
+          "title": "Prettier tools, terrible levels",
+          "date": "2026-11-06",
+          "precision": "day",
+          "displayDate": "November 6, 2026",
+          "approximate": false,
+          "category": "patch",
+          "featured": false,
+          "summary": "The level editor got a new look, level previews and more colours.",
+          "body": "Players could now look at featured levels before entering them. Custom levels gained colour presets, and the editor received new icons and shapes. The developers' own verdict was that the levels were still terrible.",
+          "sources": [
+            {
+              "label": "Level Devil news hub – Steam",
+              "url": "https://store.steampowered.com/news/app/3242750?l=tchinese"
+            },
+            {
+              "label": "Level Devil announcements – SteamRaw",
+              "url": "https://steamraw.com/app/3242750/level-devil"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

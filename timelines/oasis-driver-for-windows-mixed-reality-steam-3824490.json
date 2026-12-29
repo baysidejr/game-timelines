@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "game": {
+    "title": "Oasis Driver for Windows Mixed Reality",
+    "steam": [
+      "3824490"
+    ]
+  },
+  "title": "Oasis Driver for Windows Mixed Reality • How one engineer saved abandoned VR headsets",
+  "introduction": "Oasis is not a game but a free driver, and its story is a rescue. When Microsoft dropped its own family of VR headsets, one of its engineers brought them back in his own time.",
+  "chapters": [
+    {
+      "id": "headsets-left-behind",
+      "title": "Headsets left behind",
+      "events": [
+        {
+          "id": "microsoft-gives-up-on-its-vr-platform",
+          "title": "Microsoft gives up on its VR platform",
+          "date": "2023-12",
+          "precision": "month",
+          "displayDate": "December 2023",
+          "approximate": false,
+          "category": "other",
+          "featured": false,
+          "summary": "Microsoft announced that Windows Mixed Reality was on its way out.",
+          "body": "In December 2023 Microsoft announced the end of Windows Mixed Reality, the software its partners' VR headsets relied on. The decision covered the Mixed Reality Portal app and the link that let the headsets run SteamVR. Owners who stayed on Windows 11 version 23H2 could keep using their headsets with Steam through November 2026.",
+          "sources": [
+            {
+              "label": "Features and functionality removed in Windows client, Microsoft Learn",
+              "url": "https://learn.microsoft.com/en-us/windows/whats-new/removed-features"
+            },
+            {
+              "label": "Microsoft's advent calendar opens with a Windows Mixed Reality funeral, The Register",
+              "url": "https://www.theregister.com/personal-tech/2026/12/01/microsofts-advent-calendar-opens-with-a-windows-mixed-reality-funeral/5313595"
+            }
+          ]
+        },
+        {
+          "id": "the-update-that-switched-headsets-off",
+          "title": "The update that switched headsets off",
+          "date": "2024-10",
+          "precision": "month",
+          "displayDate": "October 2024",
+          "approximate": false,
+          "category": "other",
+          "featured": true,
+          "summary": "Windows 11 24H2 removed the software that Windows Mixed Reality headsets needed to work at all.",
+          "body": "In October 2024 Microsoft began rolling out Windows 11 24H2, which no longer contained Windows Mixed Reality. Headsets from Acer, Asus, Dell, HP, Lenovo and Samsung stopped working on updated PCs. Steam was no way out either, because the headsets only reached SteamVR through Microsoft's own software.",
+          "sources": [
+            {
+              "label": "Microsoft Employee Working On SteamVR Driver To Revive Windows MR Headsets, UploadVR",
+              "url": "https://www.uploadvr.com/microsoft-employee-working-on-windows-mr-steamvr-driver/"
+            },
+            {
+              "label": "Windows MR Headsets Revived By Free 'Oasis' SteamVR Driver, UploadVR",
+              "url": "https://www.uploadvr.com/oasis-steamvr-driver-revives-windows-mr-headsets-on-windows-11/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "one-engineer-s-side-project",
+      "title": "One engineer's side project",
+      "events": [
+        {
+          "id": "a-reddit-post-brings-hope",
+          "title": "A Reddit post brings hope",
+          "date": "2025-06",
+          "precision": "month",
+          "displayDate": "Around June 2025",
+          "approximate": true,
+          "category": "announcement",
+          "featured": true,
+          "summary": "Matthieu Bucchianeri revealed that he was building a new driver for the abandoned headsets.",
+          "body": "Bucchianeri, known online as mbucchia, announced Oasis on the Reddit forum for Windows Mixed Reality owners. His driver would plug the headsets straight into SteamVR, with no need for Microsoft's portal app. A video showed an HP Reverb running with it. He promised a free release in the autumn of 2025.",
+          "sources": [
+            {
+              "label": "Windows Mixed Reality is being resurrected by a lone Microsoft employee, Windows Central",
+              "url": "https://www.windowscentral.com/software-apps/windows-11/windows-mixed-reality-steamvr-oasis-driver"
+            },
+            {
+              "label": "Microsoft Employee Working On SteamVR Driver To Revive Windows MR Headsets, UploadVR",
+              "url": "https://www.uploadvr.com/microsoft-employee-working-on-windows-mr-steamvr-driver/"
+            }
+          ]
+        },
+        {
+          "id": "from-rockets-to-rescued-headsets",
+          "title": "From rockets to rescued headsets",
+          "date": null,
+          "precision": "unknown",
+          "displayDate": "Date unknown",
+          "approximate": false,
+          "category": "development",
+          "featured": true,
+          "summary": "The man behind Oasis had worked on PlayStation VR, SpaceX craft and Microsoft's own mixed reality devices.",
+          "body": "Before Oasis, Bucchianeri had worked on the PS4 and the first PlayStation VR at Sony, and on Falcon 9 and Dragon at SpaceX. At Microsoft he worked on HoloLens and Windows Mixed Reality before moving to Xbox. He put the driver down to deep reverse engineering, helped by luck and perseverance. Its name was a quiet nod to the past: Oasis had been Microsoft's internal codename for Windows Mixed Reality.",
+          "sources": [
+            {
+              "label": "Microsoft Employee Working On SteamVR Driver To Revive Windows MR Headsets, UploadVR",
+              "url": "https://www.uploadvr.com/microsoft-employee-working-on-windows-mr-steamvr-driver/"
+            },
+            {
+              "label": "Windows MR Headsets Revived By Free 'Oasis' SteamVR Driver, UploadVR",
+              "url": "https://www.uploadvr.com/oasis-steamvr-driver-revives-windows-mr-headsets-on-windows-11/"
+            }
+          ]
+        },
+        {
+          "id": "why-the-code-stays-closed",
+          "title": "Why the code stays closed",
+          "date": null,
+          "precision": "unknown",
+          "displayDate": "Date unknown",
+          "approximate": false,
+          "category": "development",
+          "featured": false,
+          "summary": "Working at Microsoft meant that Bucchianeri had to tread carefully with a private project.",
+          "body": "Bucchianeri stressed that Oasis was a personal project, made without Microsoft's involvement. He said it broke no confidentiality agreements and used none of the company's own software. To avoid any risk on that front, he decided not to publish the source code.",
+          "sources": [
+            {
+              "label": "HP Reverb G2 & Co: New driver makes Windows VR glasses usable again, heise online",
+              "url": "https://www.heise.de/en/news/HP-Reverb-G2-Co-New-driver-makes-Windows-VR-glasses-usable-again-10511180.html"
+            },
+            {
+              "label": "Microsoft engineer revives Windows Mixed Reality headsets, Windows Central",
+              "url": "https://www.windowscentral.com/microsoft/windows-11/microsoft-employee-reverse-engineers-windows-mixed-reality-driver-and-restores-life-to-abandoned-headsets-with-native-steamvr-support"
+            }
+          ]
+        },
+        {
+          "id": "a-date-and-a-dead-end-with-amd",
+          "title": "A date, and a dead end with AMD",
+          "date": "2025-08",
+          "precision": "month",
+          "displayDate": "August 2025",
+          "approximate": false,
+          "category": "announcement",
+          "featured": false,
+          "summary": "Oasis got a planned release date, but only for people with Nvidia graphics cards.",
+          "body": "In August 2025 Bucchianeri named 29 August as the planned release day, provided Valve approved the driver for Steam. There was bad news for owners of AMD cards. He had been asking AMD for the access that Oasis needed, but now described the effort as dead in the water.",
+          "sources": [
+            {
+              "label": "'Oasis' WMR Driver Expected Later This Month, Road to VR",
+              "url": "https://roadtovr.com/oasis-wmr-driver-release-date-microsoft-pc-vr/"
+            },
+            {
+              "label": "HP Reverb G2 & Co: New driver makes Windows VR glasses usable again, heise online",
+              "url": "https://www.heise.de/en/news/HP-Reverb-G2-Co-New-driver-makes-Windows-VR-glasses-usable-again-10511180.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "back-from-the-dead",
+      "title": "Back from the dead",
+      "events": [
+        {
+          "id": "oasis-arrives-free-for-everyone",
+          "title": "Oasis arrives, free for everyone",
+          "date": "2025-08-29",
+          "precision": "day",
+          "displayDate": "August 29, 2025",
+          "approximate": false,
+          "category": "release",
+          "featured": true,
+          "summary": "The driver came out on Steam and made Windows Mixed Reality headsets usable on current Windows 11.",
+          "body": "Oasis was released on Steam on 29 August 2025, at no cost. It tracked both the headset and the controllers, with working buttons, sticks, vibration and battery levels. It also offered a simple view through the headset's cameras. SteamVR was the only other software it needed, though an Nvidia graphics card was still a must.",
+          "sources": [
+            {
+              "label": "Oasis Driver for Windows Mixed Reality, Steam store",
+              "url": "https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/"
+            },
+            {
+              "label": "Windows MR Headsets Revived By Free 'Oasis' SteamVR Driver, UploadVR",
+              "url": "https://www.uploadvr.com/oasis-steamvr-driver-revives-windows-mr-headsets-on-windows-11/"
+            }
+          ]
+        },
+        {
+          "id": "a-lifeline-for-virtual-racers",
+          "title": "A lifeline for virtual racers",
+          "date": "2025-09",
+          "precision": "month",
+          "displayDate": "Around September 2025",
+          "approximate": true,
+          "category": "community",
+          "featured": false,
+          "summary": "Sim racing fans welcomed a way to update Windows without losing their headsets.",
+          "body": "The racing site OverTake wrote that some players had put off updating Windows 11 just to keep their headsets alive. It described Oasis as a lifeline for thousands of devices. The catch, it noted, was the need for an Nvidia card, a limit the Steam page blamed on AMD and Intel rather than on the driver's maker.",
+          "sources": [
+            {
+              "label": "Oasis VR Driver: Reviving Windows Mixed Reality Headsets, OverTake",
+              "url": "https://www.overtake.gg/news/oasis-vr-driver-reviving-windows-mixed-reality-headsets.3650/"
+            }
+          ]
+        },
+        {
+          "id": "steamvr-starts-fetching-oasis-itself",
+          "title": "SteamVR starts fetching Oasis itself",
+          "date": null,
+          "precision": "unknown",
+          "displayDate": "Date unknown",
+          "approximate": false,
+          "category": "other",
+          "featured": false,
+          "summary": "A test version of SteamVR began installing the driver automatically for people who needed it.",
+          "body": "With beta version 2.13.1, SteamVR learned to spot a Windows Mixed Reality headset on a PC that no longer had Microsoft's software. It then chose and installed Oasis by itself. One person's private project had become part of how Valve's own platform handles these headsets.",
+          "sources": [
+            {
+              "label": "How to Set Up HP Reverb G2 on Windows 11 with Oasis and SteamVR, WindowsForum",
+              "url": "https://windowsforum.com/news/how-to-set-up-hp-reverb-g2-on-windows-11-with-oasis-and-steamvr.455959/"
+            },
+            {
+              "label": "HP Reverb G2, VR By You",
+              "url": "https://vrbyyou.com/encyclopedia/hp-reverb-g2/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opening-the-doors-wider",
+      "title": "Opening the doors wider",
+      "events": [
+        {
+          "id": "amd-owners-finally-get-in",
+          "title": "AMD owners finally get in",
+          "date": null,
+          "precision": "unknown",
+          "displayDate": "Date unknown",
+          "approximate": false,
+          "category": "patch",
+          "featured": true,
+          "summary": "Support for AMD graphics cards was added after launch, despite the earlier dead end.",
+          "body": "Oasis was limited to Nvidia cards when it first came out, but AMD support followed later. It needs a Radeon RX 5000 series card or newer, and Windows 11 24H2 or later. On the older 23H2 version, AMD's driver still blocks Oasis. Intel graphics remain unsupported.",
+          "sources": [
+            {
+              "label": "How to Set Up HP Reverb G2 on Windows 11 with Oasis and SteamVR, WindowsForum",
+              "url": "https://windowsforum.com/news/how-to-set-up-hp-reverb-g2-on-windows-11-with-oasis-and-steamvr.455959/"
+            },
+            {
+              "label": "Oasis Driver for Windows Mixed Reality, Steam store",
+              "url": "https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/"
+            }
+          ]
+        },
+        {
+          "id": "a-windows-driver-crosses-to-linux",
+          "title": "A Windows driver crosses to Linux",
+          "date": null,
+          "precision": "unknown",
+          "displayDate": "Date unknown",
+          "approximate": false,
+          "category": "platform_release",
+          "featured": false,
+          "summary": "With outside help, headsets built for Windows began working on Linux too.",
+          "body": "The Steam page tells Linux users that they can run Oasis through a tool called Ignition, and thanks Bnuuy Solutions for it. A player on Steam was delighted that an old HP Reverb G2 now had a life on both Windows and Linux. The same player praised Oasis for keeping usable headsets from becoming electronic waste.",
+          "sources": [
+            {
+              "label": "Oasis Driver for Windows Mixed Reality, Steam store",
+              "url": "https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/"
+            },
+            {
+              "label": "Oasis Driver for Windows Mixed Reality, Steam Community",
+              "url": "https://steamcommunity.com/app/3824490"
+            }
+          ]
+        },
+        {
+          "id": "bluetooth-comes-built-in",
+          "title": "Bluetooth comes built in",
+          "date": "2026-03-21",
+          "precision": "day",
+          "displayDate": "March 21, 2026",
+          "approximate": false,
+          "category": "patch",
+          "featured": false,
+          "summary": "Version 1.0.3 gave Oasis its own Bluetooth support.",
+          "body": "Bucchianeri announced Oasis 1.0.3 on 21 March 2026, with built-in Bluetooth support as its headline feature. Two quick follow-up fixes came on 3 and 7 April. More than half a year after release, the driver was still being actively improved.",
+          "sources": [
+            {
+              "label": "Oasis Driver for Windows Mixed Reality, SteamRaw",
+              "url": "https://steamraw.com/app/3824490/oasis-driver-for-windows-mixed-reality"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-last-one-standing",
+      "title": "The last one standing",
+      "events": [
+        {
+          "id": "microsoft-s-support-runs-out",
+          "title": "Microsoft's support runs out",
+          "date": "2026-11",
+          "precision": "month",
+          "displayDate": "November 2026",
+          "approximate": false,
+          "category": "other",
+          "featured": true,
+          "summary": "The final reprieve for Windows Mixed Reality ended, while Oasis carried on.",
+          "body": "At the end of November 2026 Microsoft's remaining support for Windows Mixed Reality expired. There would be no more security updates, bug fixes or technical help. The Register called it a funeral, but pointed out that Oasis kept compatible headsets running through SteamVR.",
+          "sources": [
+            {
+              "label": "Microsoft's advent calendar opens with a Windows Mixed Reality funeral, The Register",
+              "url": "https://www.theregister.com/personal-tech/2026/12/01/microsofts-advent-calendar-opens-with-a-windows-mixed-reality-funeral/5313595"
+            }
+          ]
+        },
+        {
+          "id": "a-better-picture-for-old-screens",
+          "title": "A better picture for old screens",
+          "date": "2026-12-15",
+          "precision": "day",
+          "displayDate": "December 15, 2026",
+          "approximate": false,
+          "category": "patch",
+          "featured": false,
+          "summary": "Two weeks after Microsoft's support ended, Oasis 1.0.6 brought graphics improvements.",
+          "body": "Version 1.0.6 was announced on Steam on 15 December 2026 as a graphics update. In the weeks before, test versions had tried out controls for vibrance, saturation and contrast. They also tackled image tearing on Nvidia cards and added a 60 Hz mode for AMD.",
+          "sources": [
+            {
+              "label": "Oasis Preview Updated / Vibrance, saturation and contrast settings, Steam News",
+              "url": "https://store.steampowered.com/news/app/3824490/view/670635005516447758"
+            }
+          ]
+        },
+        {
+          "id": "a-thousand-grateful-reviews",
+          "title": "A thousand grateful reviews",
+          "date": "2026-12",
+          "precision": "month",
+          "displayDate": "Around December 2026",
+          "approximate": true,
+          "category": "community",
+          "featured": false,
+          "summary": "By the end of 2026, 98 percent of more than a thousand Steam reviews were positive.",
+          "body": "Steam rated Oasis as overwhelmingly positive, based on 1,060 user reviews. On its community page, players told how it had saved their HP Reverb headsets for flight simulators. Not everyone was happy: some reported drifting or tracking trouble with the Reverb G2.",
+          "sources": [
+            {
+              "label": "Oasis Driver for Windows Mixed Reality, Steam store",
+              "url": "https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/"
+            },
+            {
+              "label": "Oasis Driver for Windows Mixed Reality, Steam Community",
+              "url": "https://steamcommunity.com/app/3824490"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

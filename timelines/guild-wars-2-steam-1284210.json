@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 1,
+  "game": {
+    "title": "Guild Wars 2®",
+    "steam": [
+      "1284210"
+    ]
+  },
+  "title": "Guild Wars 2® • The sequel born from a cancelled campaign",
+  "introduction": "Guild Wars 2 began when its makers realised that their next campaign would change the first game too much. This is how that idea became an online world that has kept growing since 2012.",
+  "chapters": [
+    {
+      "id": "from-utopia-to-tyria",
+      "title": "From Utopia to Tyria",
+      "events": [
+        {
+          "id": "the-campaign-that-had-to-die",
+          "title": "The campaign that had to die",
+          "date": "2007",
+          "precision": "year",
+          "displayDate": "Around 2007",
+          "approximate": true,
+          "category": "development",
+          "featured": true,
+          "summary": "ArenaNet cancelled a fourth Guild Wars campaign called Utopia and turned its ambitions towards a new game.",
+          "body": "Utopia was to be built around giant events in a world that kept changing, with a stronger story and more active combat. Designer Colin Johanson later explained that the team saw how far this would move the game from what its players were used to. New campaigns had also been piling on features and skills, which made the original ever harder to balance. ArenaNet dropped Utopia in early 2007 and chose to make a separate sequel, so that fans of the first game could keep it as it was.",
+          "sources": [
+            {
+              "label": "Guild Wars 2 Developer Interview, bit-tech",
+              "url": "https://bit-tech.net/reviews/gaming/guild-wars-2-developer-interview/2/"
+            },
+            {
+              "label": "Guild Wars Utopia, Guild Wars Wiki",
+              "url": "https://wiki.guildwars.com/wiki/Guild_Wars_Utopia"
+            },
+            {
+              "label": "The Game Archaeologist: Guild Wars Utopia, Massively Overpowered",
+              "url": "https://massivelyop.com/2016/04/09/the-game-archaeologist-guild-wars-utopia/"
+            }
+          ]
+        },
+        {
+          "id": "a-sequel-announced-unusually-early",
+          "title": "A sequel announced unusually early",
+          "date": "2007-03-27",
+          "precision": "day",
+          "displayDate": "March 27, 2007",
+          "approximate": false,
+          "category": "announcement",
+          "featured": true,
+          "summary": "NCsoft and ArenaNet revealed Guild Wars 2 together with Eye of the North, the expansion that would lead into it.",
+          "body": "Details had already leaked out of PC Gamer magazine a few days earlier. The companies promised that the sequel, like the first game, would have no subscription fee. A Hall of Monuments in Eye of the North would let players carry a record of their achievements into the new game. ArenaNet expected a beta in the second half of 2008, a plan that did not hold. Johanson later said the studio spoke up so early because it did not want fans to expect more expansions for the first game.",
+          "sources": [
+            {
+              "label": "GW2 and GW: Eye of the North Announced, Blue's News",
+              "url": "https://www.bluesnews.com/s/76533/gw2-and-gw-eye-of-the-north-announced"
+            },
+            {
+              "label": "Guild Wars Sequel, Expansion Plans, Shacknews",
+              "url": "https://www.shacknews.com/article/46232/guild-wars-sequel-expansion-plans"
+            },
+            {
+              "label": "Guild Wars 2 Developer Interview, bit-tech",
+              "url": "https://bit-tech.net/reviews/gaming/guild-wars-2-developer-interview/2/"
+            },
+            {
+              "label": "Guild Wars 2, Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Guild_Wars_2"
+            }
+          ]
+        },
+        {
+          "id": "moving-paintings-break-the-silence",
+          "title": "Moving paintings break the silence",
+          "date": "2009-08",
+          "precision": "month",
+          "displayDate": "August 2009",
+          "approximate": false,
+          "category": "trailer",
+          "featured": true,
+          "summary": "After two quiet years, the first trailer appeared at Gamescom in Cologne.",
+          "body": "The trailer mixed animated concept art with footage from the game itself. It introduced the Elder Dragons and the drowned land of Orr, raised from the sea at a dragon's command. ArenaNet made the whole film in its own studio. Lead art designer Daniel Dociu said the work had helped to settle the direction of the sequel. The team also felt that its graphics engine could at last do justice to the concept art.",
+          "sources": [
+            {
+              "label": "Guild Wars 2 Impressions, GameSpot",
+              "url": "https://www.gamespot.com/articles/guild-wars-2-impressions/1100-6216004/"
+            },
+            {
+              "label": "Guild Wars 2 Teaser Trailer, Guild Wars 2 Wiki",
+              "url": "https://wiki.guildwars2.com/wiki/Guild_Wars_2_Teaser_Trailer"
+            }
+          ]
+        },
+        {
+          "id": "the-public-finally-gets-to-play",
+          "title": "The public finally gets to play",
+          "date": "2010-08",
+          "precision": "month",
+          "displayDate": "August 2010",
+          "approximate": false,
+          "category": "development",
+          "featured": false,
+          "summary": "Visitors to Gamescom 2010 could try Guild Wars 2 for the first time.",
+          "body": "ArenaNet brought a playable demo to Cologne, and then to the Penny Arcade Expo and Paris Games Week in the same year. Later demos showed the game's systems growing and changing. Wider testing took longer, because the studio had dropped its plans for a 2008 beta. It felt that players now treated a beta as a trial of a nearly finished game, and wanted to be ready for that.",
+          "sources": [
+            {
+              "label": "Guild Wars 2, Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Guild_Wars_2"
+            },
+            {
+              "label": "Guild Wars 2, Guild Wars 2 Wiki",
+              "url": "https://wiki.guildwars2.com/wiki/Guild_Wars_2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-launch-year",
+      "title": "The launch year",
+      "events": [
+        {
+          "id": "tyria-opens-its-gates",
+          "title": "Tyria opens its gates",
+          "date": "2012-08-28",
+          "precision": "day",
+          "displayDate": "August 28, 2012",
+          "approximate": false,
+          "category": "release",
+          "featured": true,
+          "summary": "Guild Wars 2 was released, more than five years after its announcement.",
+          "body": "ArenaNet had named the date only two months before, and spent the remaining time polishing and balancing. People who had bought the game in advance could start on 25 August. The story is set 250 years after the first game, in a world where the Elder Dragons have woken. Players paid once and owed no monthly fee.",
+          "sources": [
+            {
+              "label": "Guild Wars 2 launches August 28, Shacknews",
+              "url": "https://www.shacknews.com/article/74559/guild-wars-2-launches-august-28"
+            },
+            {
+              "label": "Guild Wars 2, Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Guild_Wars_2"
+            }
+          ]
+        },
+        {
+          "id": "so-popular-that-sales-had-to-stop",
+          "title": "So popular that sales had to stop",
+          "date": "2012-09",
+          "precision": "month",
+          "displayDate": "September 2012",
+          "approximate": false,
+          "category": "community",
+          "featured": true,
+          "summary": "The game sold over two million copies in two weeks, although ArenaNet had briefly stopped selling it.",
+          "body": "ArenaNet halted its own sales for a short time to keep the servers from overcrowding. Sales then resumed, and the two million mark was announced in the middle of September. More than 400,000 people were regularly playing at the same moment. The crowds also attracted hackers, who went looking for accounts with weak logins.",
+          "sources": [
+            {
+              "label": "Guild Wars 2 hits two million sales, PCGamesN",
+              "url": "https://www.pcgamesn.com/guildwars/guild-wars-2-hits-two-million-sales"
+            },
+            {
+              "label": "Guild Wars 2 At 2 Million Sold In Two Weeks, AListDaily",
+              "url": "https://www.alistdaily.com/media/guild-wars-2-at-2-million-sold-in-two-weeks/"
+            }
+          ]
+        },
+        {
+          "id": "a-mac-version-that-would-not-last",
+          "title": "A Mac version that would not last",
+          "date": "2012-09-18",
+          "precision": "day",
+          "displayDate": "September 18, 2012",
+          "approximate": false,
+          "category": "platform_release",
+          "featured": false,
+          "summary": "Three weeks after launch, a beta version arrived for Mac computers.",
+          "body": "The game had been developed for Windows, and the Mac version followed as a beta release. It was supported for almost nine years. ArenaNet withdrew it in 2021, because Apple's system was leaving behind OpenGL, the graphics technology it depended on.",
+          "sources": [
+            {
+              "label": "Guild Wars 2, Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Guild_Wars_2"
+            }
+          ]
+        },
+        {
+          "id": "time-magazine-picks-its-winner",
+          "title": "Time magazine picks its winner",
+          "date": "2012-12",
+          "precision": "month",
+          "displayDate": "December 2012",
+          "approximate": false,
+          "category": "award",
+          "featured": false,
+          "summary": "Time put Guild Wars 2 at the top of its list of the ten best video games of 2012.",
+          "body": "Critic Matt Peckham placed it ahead of Xenoblade Chronicles, XCOM: Enemy Unknown and Dishonored. It was a rare honour for an online role-playing game on a list that covered every kind of game. GameSpot also named it both its role-playing game and its PC game of the year.",
+          "sources": [
+            {
+              "label": "Time names Guild Wars II best game of 2012, GameSpot",
+              "url": "https://www.gamespot.com/articles/time-names-guild-wars-ii-best-game-of-2012/1100-6401228/"
+            },
+            {
+              "label": "Blog of Anna Megill",
+              "url": "https://anna-megill.squarespace.com/blog/?offset=1355951726075"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-world-that-keeps-moving",
+      "title": "A world that keeps moving",
+      "events": [
+        {
+          "id": "stories-you-had-to-be-there-for",
+          "title": "Stories you had to be there for",
+          "date": "2013-01-28",
+          "precision": "day",
+          "displayDate": "January 28, 2013",
+          "approximate": false,
+          "category": "patch",
+          "featured": false,
+          "summary": "The update Flame and Frost: Prelude began a running story that changed the world and then moved on.",
+          "body": "Players had a limited time to take part in each piece of the story. When that time was over, the content vanished, but its effects on the world remained. The first season ended with the villain Scarlet Briar leaving the city of Lion's Arch in ruins. Later seasons could be replayed. The first was brought back in five permanent episodes during 2022.",
+          "sources": [
+            {
+              "label": "Guild Wars 2, Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Guild_Wars_2"
+            }
+          ]
+        },
+        {
+          "id": "beijing-welcomes-a-giant-charr",
+          "title": "Beijing welcomes a giant charr",
+          "date": "2014-05-15",
+          "precision": "day",
+          "displayDate": "May 15, 2014",
+          "approximate": false,
+          "category": "release",
+          "featured": false,
+          "summary": "Guild Wars 2 was launched in mainland China by the publisher KongZhong.",
+          "body": "The launch was celebrated with a huge show in Beijing. ArenaNet and KongZhong shared the stage with Chinese stars. Beside them stood a statue, thirty feet tall, of Rytlock Brimstone, the horned warrior from the game's story.",
+          "sources": [
+            {
+              "label": "Guild Wars 2, Guild Wars 2 Wiki",
+              "url": "https://wiki.guildwars2.com/wiki/Guild_Wars_2"
+            }
+          ]
+        },
+        {
+          "id": "the-price-tag-disappears",
+          "title": "The price tag disappears",
+          "date": "2015-08-29",
+          "precision": "day",
+          "displayDate": "August 29, 2015",
+          "approximate": false,
+          "category": "other",
+          "featured": true,
+          "summary": "Three years after launch, the original game became free to play.",
+          "body": "More than five million copies had been sold by then. From this day, anyone could make an account and play the original game without paying. Free accounts have some restrictions, which are lifted by buying an expansion. People who had bought the game earlier kept accounts without those limits.",
+          "sources": [
+            {
+              "label": "Guild Wars 2, Guild Wars 2 Wiki",
+              "url": "https://wiki.guildwars2.com/wiki/Guild_Wars_2"
+            },
+            {
+              "label": "Guild Wars 2, Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Guild_Wars_2"
+            }
+          ]
+        },
+        {
+          "id": "gliding-into-the-jungle",
+          "title": "Gliding into the jungle",
+          "date": "2015-10-23",
+          "precision": "day",
+          "displayDate": "October 23, 2015",
+          "approximate": false,
+          "category": "expansion",
+          "featured": false,
+          "summary": "Heart of Thorns, the first expansion, took players into the Maguuma Jungle.",
+          "body": "ArenaNet had announced it in January 2015 at the PAX South show. It added four large maps, gliding, guild halls and a new profession, the Revenant. It also brought raids, which are hard battles for organised groups. The story follows the hunt for the jungle dragon Mordremoth.",
+          "sources": [
+            {
+              "label": "Guild Wars 2: Heart of Thorns, Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Guild_Wars_2:_Heart_of_Thorns"
+            },
+            {
+              "label": "Guild Wars 2: Heart of Thorns, Guild Wars 2 Wiki",
+              "url": "https://wiki.guildwars2.com/wiki/Guild_Wars_2:_Heart_of_Thorns"
+            },
+            {
+              "label": "Guild Wars 2, Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Guild_Wars_2"
+            }
+          ]
+        },
+        {
+          "id": "saddling-up-for-the-desert",
+          "title": "Saddling up for the desert",
+          "date": "2017-09-22",
+          "precision": "day",
+          "displayDate": "September 22, 2017",
+          "approximate": false,
+          "category": "expansion",
+          "featured": false,
+          "summary": "Path of Fire sent players south into the Crystal Desert and gave them mounts to ride.",
+          "body": "The second expansion introduced the raptor, springer, skimmer, jackal and griffon. Its story is a chase after Balthazar, a human god who has turned against the world. He wants the magic of the Elder Dragons for himself. Further mounts, among them the flying skyscale, came with the story season that followed.",
+          "sources": [
+            {
+              "label": "Guild Wars 2, Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Guild_Wars_2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "after-the-dragons",
+      "title": "After the dragons",
+      "events": [
+        {
+          "id": "the-dragon-saga-reaches-its-end",
+          "title": "The dragon saga reaches its end",
+          "date": "2022-02-28",
+          "precision": "day",
+          "displayDate": "February 28, 2022",
+          "approximate": false,
+          "category": "expansion",
+          "featured": false,
+          "summary": "End of Dragons returned to Cantha and closed the story that had begun in 2012.",
+          "body": "Cantha had last been visited in Guild Wars Factions, a campaign of the first game. The expansion added fishing, small boats and a siege turtle to ride. Within a month it had sold more than Path of Fire. The number of active players had also more than doubled since 2019.",
+          "sources": [
+            {
+              "label": "Guild Wars 2, Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Guild_Wars_2"
+            },
+            {
+              "label": "Guild Wars 2, Guild Wars 2 Wiki",
+              "url": "https://wiki.guildwars2.com/wiki/Guild_Wars_2"
+            }
+          ]
+        },
+        {
+          "id": "ten-years-old-and-new-on-steam",
+          "title": "Ten years old and new on Steam",
+          "date": "2022-08-23",
+          "precision": "day",
+          "displayDate": "August 23, 2022",
+          "approximate": false,
+          "category": "platform_release",
+          "featured": true,
+          "summary": "Guild Wars 2 came to Steam as part of its tenth anniversary celebrations.",
+          "body": "For a decade the game had lived outside Valve's store. ArenaNet announced the Steam launch only a week ahead, on 16 August. By then more than 16 million accounts had been created, a figure the game had passed a year earlier.",
+          "sources": [
+            {
+              "label": "Guild Wars 2, Guild Wars 2 Wiki",
+              "url": "https://wiki.guildwars2.com/wiki/Guild_Wars_2"
+            },
+            {
+              "label": "Guild Wars 2, Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Guild_Wars_2"
+            }
+          ]
+        },
+        {
+          "id": "a-pause-to-make-way-for-a-sequel",
+          "title": "A pause to make way for a sequel",
+          "date": "2026-06",
+          "precision": "month",
+          "displayDate": "June 2026",
+          "approximate": false,
+          "category": "announcement",
+          "featured": false,
+          "summary": "When Guild Wars 3 was announced, ArenaNet said it would pause work on new Guild Wars 2 expansions.",
+          "body": "Since 2023 the studio had released a smaller expansion every year: Secrets of the Obscure, Janthir Wilds and Visions of Eternity. Each one then grew through further updates. The team now plans to return to yearly expansions once Guild Wars 3 is out. A seventh expansion is already expected, but it has neither a name nor a date.",
+          "sources": [
+            {
+              "label": "Guild Wars 2, Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Guild_Wars_2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "game": {
+    "title": "Command & Conquer 3: Kane's Wrath™",
+    "steam": [
+      "24810"
+    ]
+  },
+  "title": "Command & Conquer 3: Kane's Wrath™ • The Messiah's Own Story",
+  "introduction": "In 2008, Command & Conquer handed its campaign to its most famous villain. This is how Kane's Wrath was made, how it split into two different versions, and how players kept it online after its official servers closed.",
+  "chapters": [
+    {
+      "id": "kane-takes-centre-stage",
+      "title": "Kane Takes Centre Stage",
+      "events": [
+        {
+          "id": "a-web-show-reveals-the-villain-s-return",
+          "title": "A web show reveals the villain's return",
+          "date": "2007-08-15",
+          "precision": "day",
+          "displayDate": "August 15, 2007",
+          "approximate": false,
+          "category": "announcement",
+          "featured": true,
+          "summary": "EA announced Kane's Wrath in the first episode of its own online video show, BattleCast.",
+          "body": "The announcement came less than five months after Command & Conquer 3 first went on sale. The hosts promised a story about Kane's return to power after the Second Tiberium War, running through the Third and beyond. Joe Kucan would play him again, in new live-action scenes. The producer also described a world domination mode, which he compared to the board game Risk on steroids. At this point EA planned to release the PC and Xbox 360 versions at the same time.",
+          "sources": [
+            {
+              "label": "Command & Conquer 3 expanding in early 2008 – GameSpot",
+              "url": "https://www.gamespot.com/articles/command-and-conquer-3-expanding-in-early-2008/1100-6176636/"
+            },
+            {
+              "label": "Command & Conquer 3: Tiberium Wars – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Command_&_Conquer_3:_Tiberium_Wars"
+            }
+          ]
+        },
+        {
+          "id": "the-second-studio-behind-the-game",
+          "title": "The second studio behind the game",
+          "date": null,
+          "precision": "unknown",
+          "displayDate": "Date unknown",
+          "approximate": false,
+          "category": "development",
+          "featured": true,
+          "summary": "EA Los Angeles shared the work with BreakAway Games, a studio that had already made an expansion for it.",
+          "body": "BreakAway had earlier built The Rise of the Witch-king, the 2006 expansion for The Battle for Middle-earth II. According to the Command & Conquer fan wiki, it developed Kane's Wrath under EA's supervision. The rest of EA's strategy team was busy with Red Alert 3 at the time. Early development footage from BreakAway was made public years later, in July 2015.",
+          "sources": [
+            {
+              "label": "BreakAway Games – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/BreakAway_Games"
+            },
+            {
+              "label": "Command & Conquer 3: Kane's Wrath – Command & Conquer Wiki, Fandom",
+              "url": "https://cnc.fandom.com/wiki/Command_%26_Conquer_3:_Kane%27s_Wrath"
+            }
+          ]
+        },
+        {
+          "id": "why-there-is-no-fourth-army",
+          "title": "Why there is no fourth army",
+          "date": "2007-11-15",
+          "precision": "day",
+          "displayDate": "November 15, 2007",
+          "approximate": false,
+          "category": "development",
+          "featured": false,
+          "summary": "Producer Jim Vessella explained why the team split the three existing sides into sub-factions instead of inventing a new one.",
+          "body": "Vessella told the fan site GameReplays that the team wanted to give the existing sides more depth before adding a fourth. Each of the six sub-factions got its own background story, units and style of play. The first he revealed was the Black Hand, a branch of Nod that loves fire and refuses to hide. Community players were also to be brought in to help test the balance.",
+          "sources": [
+            {
+              "label": "Kane's Wrath Developer Interview – GameReplays",
+              "url": "https://www.gamereplays.org/kaneswrath/portals.php?name=dev_interview&show=page"
+            }
+          ]
+        },
+        {
+          "id": "units-dreamed-up-by-the-fans",
+          "title": "Units dreamed up by the fans",
+          "date": "2007-11-15",
+          "precision": "day",
+          "displayDate": "November 15, 2007",
+          "approximate": false,
+          "category": "community",
+          "featured": false,
+          "summary": "Some of the new machines were based entirely on suggestions from players.",
+          "body": "Vessella named two of them: the Hammerhead gunship and the Specter artillery. He said they had become some of the team's favourite new units. The Hammerhead never has to fly home to re-arm, and infantry can shoot from inside it. The team also planned to build in all the balance changes and maps from the patches for the original game.",
+          "sources": [
+            {
+              "label": "Kane's Wrath Developer Interview – GameReplays",
+              "url": "https://www.gamereplays.org/kaneswrath/portals.php?name=dev_interview&show=page"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two-versions-one-messiah",
+      "title": "Two Versions, One Messiah",
+      "events": [
+        {
+          "id": "kane-s-wrath-reaches-the-pc",
+          "title": "Kane's Wrath reaches the PC",
+          "date": "2008-03-25",
+          "precision": "day",
+          "displayDate": "March 25, 2008",
+          "approximate": false,
+          "category": "release",
+          "featured": true,
+          "summary": "EA announced the PC release in North America and Europe, a year after Command & Conquer 3.",
+          "body": "The campaign has 13 missions and spans two decades of the Brotherhood of Nod's history. Around 30 minutes of filmed scenes tie it together, with Natasha Henstridge and Carl Lumbly joining Joe Kucan. EA's press release is dated 25 March, though other pages put the first American copies a day earlier. European dates fall a few days later.",
+          "sources": [
+            {
+              "label": "Press releases, C&C 3: Kane's Wrath – CnCSaga",
+              "url": "https://www.cncsaga.com/en/wiki/jeu/la-fureur-de-kane/communiques-de-presse"
+            },
+            {
+              "label": "Command & Conquer 3: Kane's Wrath – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Command_%26_Conquer_3:_Kane%27s_Wrath"
+            },
+            {
+              "label": "Command & Conquer 3: Kane's Wrath – VideoGameGeek",
+              "url": "https://videogamegeek.com/videogame/81195/command-and-conquer-3-kanes-wrath"
+            }
+          ]
+        },
+        {
+          "id": "a-ticket-to-red-alert-3-in-the-box",
+          "title": "A ticket to Red Alert 3 in the box",
+          "date": "2008-03",
+          "precision": "month",
+          "displayDate": "March 2008",
+          "approximate": false,
+          "category": "other",
+          "featured": false,
+          "summary": "Buyers of Kane's Wrath also got a code for the test version of the next Command & Conquer game.",
+          "body": "The code opened the door to the Red Alert 3 beta, which EA promised for that summer. It also came with the limited edition that bundled Kane's Wrath with Command & Conquer 3. Players had to register it before 15 September 2008.",
+          "sources": [
+            {
+              "label": "Command & Conquer 3: Kane's Wrath – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Command_&_Conquer_3:_Kane's_Wrath"
+            },
+            {
+              "label": "Press releases, C&C 3: Kane's Wrath – CnCSaga",
+              "url": "https://www.cncsaga.com/en/wiki/jeu/la-fureur-de-kane/communiques-de-presse"
+            }
+          ]
+        },
+        {
+          "id": "critics-like-the-battles-not-the-story",
+          "title": "Critics like the battles, not the story",
+          "date": "2008-03-28",
+          "precision": "day",
+          "displayDate": "March 28, 2008",
+          "approximate": false,
+          "category": "other",
+          "featured": false,
+          "summary": "GameSpot found the PC version fast and fun, but also called it a wasted opportunity.",
+          "body": "Reviewer Kevin VanOrd felt the expansion did not improve the main game in any meaningful way. He found the campaign scattered, and thought it stopped just as it was getting good. Joe Kucan's performance as Kane was a highlight for him. IGN was fairly positive with a score of 7.9, and expected old-school strategy fans to be kept busy for a long time.",
+          "sources": [
+            {
+              "label": "Command & Conquer 3: Kane's Wrath Review (PC) – GameSpot",
+              "url": "https://www.gamespot.com/reviews/command-and-conquer-3-kanes-wrath-review/1900-6188528/"
+            },
+            {
+              "label": "Command & Conquer 3: Kane's Wrath – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Command_&_Conquer_3:_Kane's_Wrath"
+            }
+          ]
+        },
+        {
+          "id": "the-console-loses-world-conquest",
+          "title": "The console loses world conquest",
+          "date": "2008-06-19",
+          "precision": "day",
+          "displayDate": "June 19, 2008",
+          "approximate": false,
+          "category": "development",
+          "featured": false,
+          "summary": "Days before the Xbox 360 release, news spread that the Global Conquest mode had been left out.",
+          "body": "Global Conquest was one of the big new features of the PC version. Vessella said that test players on the console had not taken to its turn-based style. In its place came Kane's Challenge, a ladder of battles against the other factions. It was meant to teach newcomers how each of the nine armies works, and Vessella said there were no plans to bring it to the PC.",
+          "sources": [
+            {
+              "label": "Global Conquest mode removed from Kane's Wrath – Engadget",
+              "url": "https://www.engadget.com/2008-06-19-global-conquest-mode-removed-from-kanes-wrath.html"
+            },
+            {
+              "label": "C&C3: Kane's Wrath 360 Producer Talks Console Controls – Shacknews",
+              "url": "https://www.shacknews.com/article/53222/cc3-kanes-wrath-360-producer"
+            }
+          ]
+        },
+        {
+          "id": "a-whole-new-way-to-command-on-xbox-360",
+          "title": "A whole new way to command on Xbox 360",
+          "date": "2008-06",
+          "precision": "month",
+          "displayDate": "June 2008",
+          "approximate": false,
+          "category": "platform_release",
+          "featured": true,
+          "summary": "The Xbox 360 version followed in June as a complete game that did not need Command & Conquer 3.",
+          "body": "Its big idea was a radial menu, worked with the analogue stick instead of the directional pad. A prototype had come out of work on Command & Conquer 3. The campaign was made gentler for newcomers, and the console got five multiplayer modes where the PC had one. Vessella admitted that nobody on the team had earned the achievement for beating the hardest computer opponent one on one.",
+          "sources": [
+            {
+              "label": "C&C3: Kane's Wrath 360 Producer Talks Console Controls – Shacknews",
+              "url": "https://www.shacknews.com/article/53222/cc3-kanes-wrath-360-producer"
+            },
+            {
+              "label": "Command & Conquer 3: Kane's Wrath – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Command_%26_Conquer_3:_Kane%27s_Wrath"
+            }
+          ]
+        },
+        {
+          "id": "a-cut-that-critics-applauded",
+          "title": "A cut that critics applauded",
+          "date": "2008-07-01",
+          "precision": "day",
+          "displayDate": "July 1, 2008",
+          "approximate": false,
+          "category": "other",
+          "featured": false,
+          "summary": "GameSpot gave the Xbox 360 version 7.5 and praised the decision to drop Global Conquest.",
+          "body": "Kevin VanOrd, who had also reviewed the PC version, called the swap for Kane's Challenge EA's wisest move. He noted that the game ran very well, without the technical trouble of other recent console strategy games. The campaign still left him lukewarm.",
+          "sources": [
+            {
+              "label": "Command & Conquer 3: Kane's Wrath Review (Xbox 360) – GameSpot",
+              "url": "https://www.gamespot.com/reviews/command-and-conquer-3-kanes-wrath-review/1900-6193250/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-players-take-over",
+      "title": "The Players Take Over",
+      "events": [
+        {
+          "id": "the-last-official-patch-shakes-up-nine-armies",
+          "title": "The last official patch shakes up nine armies",
+          "date": "2008-12",
+          "precision": "month",
+          "displayDate": "December 2008",
+          "approximate": false,
+          "category": "patch",
+          "featured": false,
+          "summary": "Version 1.02 fixed a long list of bugs and adjusted all nine factions.",
+          "body": "The patch came from EA's Command & Conquer live team. It repaired beacons for the sub-factions and closed an exploit that let small units sneak along the edge of one tournament map. Many units were rebalanced, and the economy was changed slightly. Fan wikis still list 1.02 as the latest official version.",
+          "sources": [
+            {
+              "label": "Patch 1.02 announced – BF2S Forums",
+              "url": "https://forums.bf2s.com/viewtopic.php?id=116474"
+            },
+            {
+              "label": "Kane's Wrath Version 1.02 Patch Notes – CNCNZ Forums",
+              "url": "https://forums.cncnz.com/topic/11084-kanes-wrath-version-102-patch-notes/?tab=comments"
+            },
+            {
+              "label": "Command & Conquer 3: Kane's Wrath – Neo Encyclopedia Wiki, Fandom",
+              "url": "https://neoencyclopedia.fandom.com/wiki/Command_%26_Conquer_3:_Kane%27s_Wrath"
+            }
+          ]
+        },
+        {
+          "id": "fans-carry-on-patching",
+          "title": "Fans carry on patching",
+          "date": "2012-06-27",
+          "precision": "day",
+          "displayDate": "June 27, 2012",
+          "approximate": false,
+          "category": "community",
+          "featured": false,
+          "summary": "More than three years after the last official patch, GameReplays published a new round of community fixes.",
+          "body": "The community patch was called 1.02+, after the official version it built on. It made units respond faster and shortened the delay on several abilities. It also cleared up old faults, such as unreliable electromagnetic weapons and an unintentionally pink Juggernaut.",
+          "sources": [
+            {
+              "label": "New 1.02+ Patch Bugfix Released – GameReplays",
+              "url": "https://www.gamereplays.org/kaneswrath/portals.php?show=page&name=kanes-wrath-new-1-02-community-patch-june-2012"
+            }
+          ]
+        },
+        {
+          "id": "the-servers-close-and-the-fans-build-their-own",
+          "title": "The servers close and the fans build their own",
+          "date": "2014-06-30",
+          "precision": "day",
+          "displayDate": "June 30, 2014",
+          "approximate": false,
+          "category": "preservation",
+          "featured": true,
+          "summary": "When GameSpy's closure ended official online play, volunteers switched on a replacement called C&C:Online.",
+          "body": "GameSpy had announced that its hosting would stop on 31 May 2014, and five Command & Conquer games depended on it. The non-profit group Revora built a server that imitates the old service, so the game's own online menus kept working. GameReplays helped players to keep their old names and statistics. Custom map transfers returned in September of that year.",
+          "sources": [
+            {
+              "label": "C&C:Online – New Online Service Announcement – GameReplays",
+              "url": "https://www.gamereplays.org/kaneswrath/portals.php?show=page&name=gamespy-closure-new-service-announcement"
+            },
+            {
+              "label": "C&C Online 5 Year Anniversary – GameReplays",
+              "url": "https://www.gamereplays.org/kaneswrath/portals.php?show=news&news_id=1025840"
+            },
+            {
+              "label": "GameSpy Closure: Online hosting ends 31 May 2014 – GameReplays",
+              "url": "https://www.gamereplays.org/kaneswrath/portals.php?name=gamespy-shutdown-announce&show=page"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-second-life-on-steam",
+      "title": "A Second Life on Steam",
+      "events": [
+        {
+          "id": "the-whole-saga-lands-on-steam-by-surprise",
+          "title": "The whole saga lands on Steam by surprise",
+          "date": "2024-03-07",
+          "precision": "day",
+          "displayDate": "March 7, 2024",
+          "approximate": false,
+          "category": "other",
+          "featured": false,
+          "summary": "EA released Command & Conquer The Ultimate Collection on Steam, with Kane's Wrath as part of it.",
+          "body": "The bundle brought older games such as Tiberian Sun, Red Alert 2 and Generals to Steam for the first time. EA had asked a small group of community members how best to deliver it. On 24 March 2024, Kane's Wrath reached its highest recorded number of simultaneous players on Steam, at 971. That was sixteen years after its first release, almost to the day.",
+          "sources": [
+            {
+              "label": "The Ultimate Collection now available on Steam – EA Answers",
+              "url": "https://answers.ea.com/t5/Other-Command-Conquer-Games/Info-Command-amp-Conquer-The-Ultimate-Collection-now-available/td-p/13546272"
+            },
+            {
+              "label": "C&C The Ultimate Collection, Now on Steam – C&C Labs",
+              "url": "https://www.cnclabs.com/news/item/1888/"
+            },
+            {
+              "label": "Command & Conquer The Ultimate Collection launched on Steam – GamingOnLinux",
+              "url": "https://www.gamingonlinux.com/2024/03/command-conquer-the-ultimate-collection-launched-on-steam-and-other-classics/"
+            },
+            {
+              "label": "Command & Conquer 3: Kane's Wrath – SteamDB",
+              "url": "https://steamdb.info/app/24810/patchnotes/"
+            }
+          ]
+        },
+        {
+          "id": "ea-hands-modders-the-workshop-keys",
+          "title": "EA hands modders the workshop keys",
+          "date": "2025-02-27",
+          "precision": "day",
+          "displayDate": "February 27, 2025",
+          "approximate": false,
+          "category": "patch",
+          "featured": true,
+          "summary": "Kane's Wrath gained Steam Workshop support, giving player-made maps an official home.",
+          "body": "EA also updated the map editors so that fans can publish straight to the Workshop. Alongside this came a modding pack with data, scripts, shaders and map files from the games that share this engine. On the same day EA opened the full source code of four other releases in the series, including the 1995 original and Generals.",
+          "sources": [
+            {
+              "label": "C&C Steam Workshop Support & Source Code – Electronic Arts",
+              "url": "https://www.ea.com/games/command-and-conquer/command-and-conquer-remastered/news/steam-workshop-support"
+            },
+            {
+              "label": "C&C Steam Workshop Support & Source Code – Steam News",
+              "url": "https://store.steampowered.com/news/app/24810/view/514077209152980152"
+            },
+            {
+              "label": "Electronic Arts Releases Source Code For Several Command & Conquer Titles – WorthPlaying",
+              "url": "https://worthplaying.com/article/2025/2/27/news/145255-electronic-arts-releases-source-code-for-several-command-conquer-titles-enables-steam-workshop-support/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

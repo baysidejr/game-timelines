@@ -1,0 +1,427 @@
+{
+  "schemaVersion": 1,
+  "game": {
+    "title": "Guild Wars® Reforged",
+    "steam": [
+      "29720"
+    ]
+  },
+  "title": "Guild Wars® Reforged • The online world that refused to close",
+  "introduction": "Three former Blizzard developers set out to make an online role-playing game without a monthly fee. More than twenty years later it is still running, and it is growing again.",
+  "chapters": [
+    {
+      "id": "a-different-kind-of-online-game",
+      "title": "A Different Kind of Online Game",
+      "events": [
+        {
+          "id": "three-blizzard-veterans-start-over",
+          "title": "Three Blizzard veterans start over",
+          "date": "2000",
+          "precision": "year",
+          "displayDate": "2000",
+          "approximate": false,
+          "category": "development",
+          "featured": true,
+          "summary": "Mike O'Brien, Patrick Wyatt and Jeff Strain founded the studio that would make Guild Wars.",
+          "body": "All three founders came from Blizzard, where they had been involved with games such as Warcraft, Diablo and StarCraft. They first called their company Triforge, but soon renamed it ArenaNet. They wanted to build their own game network, do without subscriptions and stream updates to players instead of making them wait for patches. The Korean publisher NCsoft bought the studio in 2002.",
+          "sources": [
+            {
+              "label": "ArenaNet – Guild Wars Wiki",
+              "url": "https://wiki.guildwars.com/wiki/ArenaNet"
+            },
+            {
+              "label": "ArenaNet, Inc. – Giant Bomb",
+              "url": "https://giantbomb.com/wiki/Companies/ArenaNet_Inc"
+            }
+          ]
+        },
+        {
+          "id": "the-trade-show-anyone-could-join",
+          "title": "The trade show anyone could join",
+          "date": "2004-05",
+          "precision": "month",
+          "displayDate": "May 2004",
+          "approximate": false,
+          "category": "announcement",
+          "featured": true,
+          "summary": "ArenaNet let people at home play its E3 demo together with visitors on the show floor.",
+          "body": "The event was called E3 for Everyone, and it was the first public test of Guild Wars. ArenaNet opened it two days early. Jeff Strain later thanked more than 200,000 players for taking part, many of them from Asia and Europe. By the studio's own account, the demo was briefly one of the ten largest online games in the world, a year before release.",
+          "sources": [
+            {
+              "label": "E3 for Everyone – Guild Wars Wiki",
+              "url": "https://wiki.guildwars.com/wiki/E3_for_Everyone"
+            },
+            {
+              "label": "Guild Wars Updated Q&A, Post-E3 – GameSpot",
+              "url": "https://www.gamespot.com/articles/guild-wars-updated-qanda-post-e3/1100-6101559/"
+            },
+            {
+              "label": "The 10th Anniversary of Guild Wars – ArenaNet",
+              "url": "https://www.guildwars2.com/en/news/the-10th-anniversary-of-guild-wars/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "three-campaigns-and-an-expansion",
+      "title": "Three Campaigns and an Expansion",
+      "events": [
+        {
+          "id": "tyria-opens-without-a-monthly-fee",
+          "title": "Tyria opens without a monthly fee",
+          "date": "2005-04-28",
+          "precision": "day",
+          "displayDate": "April 28, 2005",
+          "approximate": false,
+          "category": "release",
+          "featured": true,
+          "summary": "Guild Wars was released and did not ask its players for a subscription.",
+          "body": "Towns and outposts were shared places where players met. Players could combine two professions, which gave them a wide choice of skills. There was a story campaign, and there were also team battles between players. This first campaign was later renamed Prophecies to set it apart from the ones that followed.",
+          "sources": [
+            {
+              "label": "Guild Wars (video game) – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Guild_Wars_(video_game)"
+            },
+            {
+              "label": "Guild Wars Hits Six Million In Sales – Game Developer",
+              "url": "https://www.gamedeveloper.com/game-platforms/-i-guild-wars-i-hits-six-million-in-sales"
+            }
+          ]
+        },
+        {
+          "id": "the-first-million-by-late-summer",
+          "title": "The first million, by late summer",
+          "date": "2005-08",
+          "precision": "month",
+          "displayDate": "Around August 2005",
+          "approximate": true,
+          "category": "community",
+          "featured": false,
+          "summary": "Guild Wars had sold one million copies by August 2005.",
+          "body": "The game reached this mark within about four months of its release. NBC News later looked back on it as an experiment that had worked. The article pointed to its critical acclaim and its passionate fans, and also noted that many people had still never heard of it.",
+          "sources": [
+            {
+              "label": "'Guild Wars': An experiment that worked – NBC News",
+              "url": "https://www.nbcnews.com/id/wbna17820122"
+            }
+          ]
+        },
+        {
+          "id": "factions-brings-two-new-professions",
+          "title": "Factions brings two new professions",
+          "date": "2006-04",
+          "precision": "month",
+          "displayDate": "April 2006",
+          "approximate": false,
+          "category": "expansion",
+          "featured": false,
+          "summary": "The second campaign, Guild Wars Factions, arrived a year after the first.",
+          "body": "Factions was a full game that could be played on its own. It could also be joined to the original, because all the campaigns share one world. It introduced two professions of its own, the Assassin and the Ritualist. This was ArenaNet's alternative to a subscription: a new campaign at full price that could attract newcomers and earlier players alike.",
+          "sources": [
+            {
+              "label": "'Guild Wars': An experiment that worked – NBC News",
+              "url": "https://www.nbcnews.com/id/wbna17820122"
+            },
+            {
+              "label": "Guild Wars – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Guild_Wars"
+            },
+            {
+              "label": "Guild Wars Hits Six Million In Sales – Game Developer",
+              "url": "https://www.gamedeveloper.com/game-platforms/-i-guild-wars-i-hits-six-million-in-sales"
+            }
+          ]
+        },
+        {
+          "id": "nightfall-only-six-months-later",
+          "title": "Nightfall, only six months later",
+          "date": "2006-10",
+          "precision": "month",
+          "displayDate": "October 2006",
+          "approximate": false,
+          "category": "expansion",
+          "featured": false,
+          "summary": "The third campaign, Guild Wars Nightfall, followed in the same year as Factions.",
+          "body": "Nightfall added the Paragon and the Dervish as new professions. Like the campaigns before it, it could be bought and played on its own. At the end of 2006 the company announced that Guild Wars had sold three million copies worldwide.",
+          "sources": [
+            {
+              "label": "'Guild Wars': An experiment that worked – NBC News",
+              "url": "https://www.nbcnews.com/id/wbna17820122"
+            },
+            {
+              "label": "Guild Wars – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Guild_Wars"
+            }
+          ]
+        },
+        {
+          "id": "eye-of-the-north-builds-a-bridge",
+          "title": "Eye of the North builds a bridge",
+          "date": "2007",
+          "precision": "year",
+          "displayDate": "2007",
+          "approximate": false,
+          "category": "expansion",
+          "featured": false,
+          "summary": "The only true expansion of the game was meant to round off the story and lead towards a sequel.",
+          "body": "Unlike the campaigns, Eye of the North needed one of the earlier games to run, and it brought no new professions. Shortly before it came out, ArenaNet announced Guild Wars 2. The sequel was planned as a fresh start for the whole world, not simply as more of the same.",
+          "sources": [
+            {
+              "label": "Guild Wars – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Guild_Wars"
+            },
+            {
+              "label": "'Guild Wars': An experiment that worked – NBC News",
+              "url": "https://www.nbcnews.com/id/wbna17820122"
+            },
+            {
+              "label": "The 10th Anniversary of Guild Wars – ArenaNet",
+              "url": "https://www.guildwars2.com/en/news/the-10th-anniversary-of-guild-wars/"
+            },
+            {
+              "label": "Guild Wars Hits Six Million In Sales – Game Developer",
+              "url": "https://www.gamedeveloper.com/game-platforms/-i-guild-wars-i-hits-six-million-in-sales"
+            }
+          ]
+        },
+        {
+          "id": "six-million-sold-and-a-place-on-steam",
+          "title": "Six million sold, and a place on Steam",
+          "date": "2009-04",
+          "precision": "month",
+          "displayDate": "April 2009",
+          "approximate": false,
+          "category": "community",
+          "featured": false,
+          "summary": "Four years after release, NCsoft reported more than six million sales for the series.",
+          "body": "The figure counted all three campaigns and the expansion together. Around the same time, NCsoft had announced that Guild Wars would be sold through Steam. Studio head Mike O'Brien said the team was humbled by the response of the players.",
+          "sources": [
+            {
+              "label": "Guild Wars Hits Six Million In Sales – Game Developer",
+              "url": "https://www.gamedeveloper.com/game-platforms/-i-guild-wars-i-hits-six-million-in-sales"
+            },
+            {
+              "label": "Guild Wars – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Guild_Wars"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-quiet-years",
+      "title": "The Quiet Years",
+      "events": [
+        {
+          "id": "a-game-taught-to-look-after-itself",
+          "title": "A game taught to look after itself",
+          "date": "2013-05",
+          "precision": "month",
+          "displayDate": "May 2013",
+          "approximate": false,
+          "category": "preservation",
+          "featured": true,
+          "summary": "ArenaNet stopped making new content and automated the game so that it could keep running.",
+          "body": "By now the studio's attention had moved to Guild Wars 2. Tournaments, events and birthday presents were set up to run without staff. Even the trim on the winning guild's capes, which an employee used to hand out in person, became automatic. A live team stayed on to fix crashes and other serious problems.",
+          "sources": [
+            {
+              "label": "ArenaNet ceases Guild Wars 1 live development, automates game – Engadget",
+              "url": "https://www.engadget.com/2013-05-17-arenanet-ceases-guild-wars-live-development-automates-game.html"
+            },
+            {
+              "label": "GuildWars.com news – Guild Wars Wiki",
+              "url": "https://wiki.guildwars.com/wiki/GuildWars.com_news"
+            },
+            {
+              "label": "Guild Wars enters automated maintenance – PCGamesN",
+              "url": "https://www.pcgamesn.com/guildwars/guild-wars-enters-automated-maintenance-will-keep-guild-wars-running-years-come"
+            }
+          ]
+        },
+        {
+          "id": "two-developers-clear-the-fog",
+          "title": "Two developers clear the fog",
+          "date": "2018-05-09",
+          "precision": "day",
+          "displayDate": "May 9, 2018",
+          "approximate": false,
+          "category": "patch",
+          "featured": true,
+          "summary": "A surprise update made the old game look sharper and doubled how far players could see.",
+          "body": "Stephen Clarke-Willson and Bill Freist did much of this outside their official jobs at ArenaNet, and Freist worked on it in his spare time. He had come across a command that Clarke-Willson had added to draw the game in higher quality, and he turned it into an option for everyone. The update also brought smoother edges and better support for windowed play. Better shadows followed in June.",
+          "sources": [
+            {
+              "label": "The Two Developers Keeping Guild Wars 1 Alive – Kotaku",
+              "url": "https://kotaku.com/the-two-developers-keeping-guild-wars-1-alive-1826435630"
+            },
+            {
+              "label": "Game updates: 2018 – Guild Wars Wiki",
+              "url": "https://wiki.guildwars.com/wiki/Game_updates:2018"
+            },
+            {
+              "label": "Classic Guild Wars 1 just got a huge graphics update – Massively Overpowered",
+              "url": "https://massivelyop.com/2018/05/10/classic-guild-wars-1-just-got-a-huge-graphics-update/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reforged",
+      "title": "Reforged",
+      "events": [
+        {
+          "id": "old-friends-return-with-a-plan",
+          "title": "Old friends return with a plan",
+          "date": "2025-11",
+          "precision": "month",
+          "displayDate": "November 2025",
+          "approximate": false,
+          "category": "announcement",
+          "featured": false,
+          "summary": "ArenaNet and the studio 2weeks surprised players by announcing Guild Wars Reforged.",
+          "body": "Brandon Dillon and Richard Foge of 2weeks had first met at ArenaNet while working on Guild Wars. The game's 20th anniversary brought many players back, and it also showed how awkward the game could be on modern computers. 2weeks contacted ArenaNet around that time, and the two studios soon became partners. They had already been working on the update for several months when they announced it.",
+          "sources": [
+            {
+              "label": "Announcing Guild Wars Reforged – 2weeks",
+              "url": "https://2weeks.substack.com/p/announcing-guild-wars-reforged"
+            },
+            {
+              "label": "Guild Wars Reforged will set up the game for future DLC – Massively Overpowered",
+              "url": "https://massivelyop.com/2025/11/20/guild-wars-reforged-will-set-up-the-game-for-future-dlc-though-arenanet-is-making-no-promises/"
+            }
+          ]
+        },
+        {
+          "id": "ready-for-the-sofa-at-last",
+          "title": "Ready for the sofa at last",
+          "date": "2025-12-03",
+          "precision": "day",
+          "displayDate": "December 3, 2025",
+          "approximate": false,
+          "category": "remaster",
+          "featured": true,
+          "summary": "Guild Wars Reforged came out with full controller support, a new interface and better picture and sound.",
+          "body": "The team had noticed that people were playing on big televisions and on handhelds such as the Steam Deck, so it decided to support both properly. Existing players got the update for free, while newcomers paid about 20 dollars for the three campaigns. Eye of the North was left out of the bundle and treated as an add-on. Reviews from Steam users were very positive.",
+          "sources": [
+            {
+              "label": "Guild Wars Reforged has arrived on Steam – GamingOnLinux",
+              "url": "https://www.gamingonlinux.com/2025/12/guild-wars-reforged-has-arrived-on-steam/"
+            },
+            {
+              "label": "ArenaNet Reveals Guild Wars Reforged – Yahoo Tech",
+              "url": "https://tech.yahoo.com/gaming/articles/arenanet-reveals-guild-wars-reforged-140000979.html"
+            },
+            {
+              "label": "Guild Wars (video game) – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Guild_Wars_(video_game)"
+            },
+            {
+              "label": "Guild Wars Reforged will set up the game for future DLC – Massively Overpowered",
+              "url": "https://massivelyop.com/2025/11/20/guild-wars-reforged-will-set-up-the-game-for-future-dlc-though-arenanet-is-making-no-promises/"
+            },
+            {
+              "label": "Guild Wars Reforged – Steam store page",
+              "url": "https://store.steampowered.com/app/29720/Guild_Wars_Reforged/"
+            }
+          ]
+        },
+        {
+          "id": "not-nearly-enough-servers",
+          "title": "Not nearly enough servers",
+          "date": "2025-12",
+          "precision": "month",
+          "displayDate": "December 2025",
+          "approximate": false,
+          "category": "community",
+          "featured": false,
+          "summary": "So many players came to Reforged that the team's own forecast was far too low.",
+          "body": "The 20th anniversary had already needed twice the usual number of servers. The team guessed that Reforged would need four times as many as normal, and even that was not enough. Compared with the weeks before, unit sales rose by more than 16,000 percent and five times as many people played at once. On Steam alone, the peak was around 5,600 players.",
+          "sources": [
+            {
+              "label": "Guild Wars Reforged's December 2025 launch sales – Massively Overpowered",
+              "url": "https://massivelyop.com/2026/01/28/guild-wars-reforgeds-december-2025-launch-generated-more-than-a-16000-increase-in-sales/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-life-in-an-old-world",
+      "title": "New Life in an Old World",
+      "events": [
+        {
+          "id": "a-new-way-to-play-the-old-story",
+          "title": "A new way to play the old story",
+          "date": "2026-05-27",
+          "precision": "day",
+          "displayDate": "May 27, 2026",
+          "approximate": false,
+          "category": "patch",
+          "featured": false,
+          "summary": "Reforged Mode left its alpha test and was switched on by default for new characters.",
+          "body": "This optional mode had grown over several updates in early 2026. It adjusted rewards and added new quests, heroes and a dungeon called the Forsaken Tunnels. Players could still switch it off. ArenaNet also promised a Veteran mode for later, so that the classic experience would be preserved.",
+          "sources": [
+            {
+              "label": "Update May 27, 2026 – Guild Wars Wiki",
+              "url": "https://wiki.guildwars.com/wiki/Feedback:Game_updates/20260527"
+            },
+            {
+              "label": "Guild Wars Reforged – Guild Wars Wiki",
+              "url": "https://wiki.guildwars.com/wiki/Guild_Wars_Reforged"
+            },
+            {
+              "label": "Game updates: 2026 – Guild Wars Wiki",
+              "url": "https://wiki.guildwars.com/wiki/Game_updates:2026"
+            }
+          ]
+        },
+        {
+          "id": "tyria-fits-in-a-pocket",
+          "title": "Tyria fits in a pocket",
+          "date": "2026-06-24",
+          "precision": "day",
+          "displayDate": "June 24, 2026",
+          "approximate": false,
+          "category": "platform_release",
+          "featured": false,
+          "summary": "Guild Wars Reforged was released worldwide on iOS and Android.",
+          "body": "More than 21 years after its first release on PC, the game could be played on phones and tablets. An update on the same day fixed graphics problems on mobile, such as water reflections in Nightfall. It also changed how computer-controlled heroes behave in battle.",
+          "sources": [
+            {
+              "label": "Game updates: 2026 – Guild Wars Wiki",
+              "url": "https://wiki.guildwars.com/wiki/Game_updates:2026"
+            },
+            {
+              "label": "Update June 24, 2026 – Steam news",
+              "url": "https://store.steampowered.com/news/app/29720/view/713405247292178448"
+            }
+          ]
+        },
+        {
+          "id": "a-new-expansion-called-afterlife",
+          "title": "A new expansion called Afterlife",
+          "date": "2026",
+          "precision": "year",
+          "displayDate": "Around 2026",
+          "approximate": true,
+          "category": "expansion",
+          "featured": false,
+          "summary": "ArenaNet and 2weeks made a new expansion for the original game, with a storyline of its own.",
+          "body": "In Afterlife, players help the Order of the Moonless Night to fight Nightmares while a new cult causes trouble. Studio head Colin Johanson said the team had quietly taken a chance on something bigger while it was working on Reforged. The story has a new setting and new characters, with links to the tales of 2005 to 2007. ArenaNet had also announced Guild Wars 3 in 2026, and it promised to keep developing all three games.",
+          "sources": [
+            {
+              "label": "How ArenaNet juiced up the original Guild Wars 20 years later – GamesBeat",
+              "url": "https://gamesbeat.com/how-arenanet-juiced-up-original-guild-wars-20-years-later-interview/"
+            },
+            {
+              "label": "ANet Commits to Developing All Three Guild Wars Titles – MMORPG.com",
+              "url": "https://www.mmorpg.com/news/anet-commits-to-developing-all-three-guild-wars-titles-announces-major-gw2-modernization-and-more-2000138250"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

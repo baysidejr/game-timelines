@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 1,
+  "game": {
+    "title": "Command & Conquer 3: Tiberium Wars™",
+    "steam": [
+      "24790"
+    ]
+  },
+  "title": "Command & Conquer 3: Tiberium Wars™ • Kane's return, from shelved project to award winner",
+  "introduction": "Command & Conquer went back to its Tiberium roots in 2007, with live actors, a new alien army and Joe Kucan as Kane. This is how the game was put on hold, revived, released and kept going.",
+  "chapters": [
+    {
+      "id": "the-long-way-back",
+      "title": "The Long Way Back",
+      "events": [
+        {
+          "id": "the-sequel-that-was-put-on-hold",
+          "title": "The sequel that was put on hold",
+          "date": null,
+          "precision": "unknown",
+          "displayDate": "Date unknown",
+          "approximate": false,
+          "category": "development",
+          "featured": true,
+          "summary": "Before Tiberium Wars took shape, work on a new Command & Conquer had stalled and been set aside.",
+          "body": "Executive producer Mike Verdu told the magazine PC Gameplay that his studio had spent a while on a new Command & Conquer. It did not go as they expected, so the project was paused. He said it took time for everyone to agree on a direction and for the technology to improve. His words survive in a fan translation posted on a Command & Conquer forum.",
+          "sources": [
+            {
+              "label": "Command & Conquer 3 is Coming!, translated PC Gameplay interview – CNCNZ Forums",
+              "url": "https://forums.cncnz.com/topic/5315-command-conquer-3-is-coming/?page=6"
+            }
+          ]
+        },
+        {
+          "id": "the-third-tiberium-war-is-declared",
+          "title": "The third Tiberium War is declared",
+          "date": "2006-04-20",
+          "precision": "day",
+          "displayDate": "April 20, 2006",
+          "approximate": false,
+          "category": "announcement",
+          "featured": false,
+          "summary": "Electronic Arts officially announced Command & Conquer 3 Tiberium Wars, two days after the news had come out early.",
+          "body": "The press release promised a game true to the classic series, but with modern visuals and more strategic depth. Louis Castle, who co-founded the original studio Westwood, was by then at EA Los Angeles. He called the Tiberium universe a personal favourite and said the team had waited quite some time to reveal the game. Word had already slipped out on 18 April.",
+          "sources": [
+            {
+              "label": "EA press release of 20 April 2006, reproduced on Lester Chan's blog",
+              "url": "https://lesterchan.net/blog/2006/04/21/command-conquer-3-tiberium-wars/"
+            },
+            {
+              "label": "Command & Conquer 3: Tiberium Wars – Command & Conquer Wiki",
+              "url": "https://cnc.fandom.com/wiki/Command_%26_Conquer_3:_Tiberium_Wars"
+            }
+          ]
+        },
+        {
+          "id": "fans-question-the-maker-in-germany",
+          "title": "Fans question the maker in Germany",
+          "date": "2006",
+          "precision": "year",
+          "displayDate": "2006",
+          "approximate": false,
+          "category": "development",
+          "featured": false,
+          "summary": "At the Games Convention, German fans got Mike Verdu to talk about missions, spectators and stubborn harvesters.",
+          "body": "Verdu said work on the single-player missions was only just starting, with about 30 planned. The finished game had more than 35. He described a spectator mode that would let large crowds watch a match and move the camera themselves. Blue Tiberium was back partly because the community kept asking for it. He also promised that the harvesters would be as dumb as ever, since their job was to harvest and not to think.",
+          "sources": [
+            {
+              "label": "German community interviews Mike Verdu – GameReplays.org",
+              "url": "https://www.gamereplays.org/community/index.php?showtopic=133473"
+            },
+            {
+              "label": "Demo announcement and ReadMe – Worthplaying",
+              "url": "https://worthplaying.com/article/2007/2/26/news/40082-command-conquer-tiberium-wars-x360pc-demo-available-now/"
+            }
+          ]
+        },
+        {
+          "id": "hollywood-reports-for-duty",
+          "title": "Hollywood reports for duty",
+          "date": null,
+          "precision": "unknown",
+          "displayDate": "Date unknown",
+          "approximate": false,
+          "category": "development",
+          "featured": true,
+          "summary": "EA hired one of the biggest Hollywood casts in its history for the game's live-action scenes.",
+          "body": "Josh Holloway from Lost and Tricia Helfer from Battlestar Galactica joined the Brotherhood of Nod. Michael Ironside, Billy Dee Williams and Grace Park played for the GDI side. Helfer said she looked forward to it all the more once she learned she would act in person and not become a computer-generated character. The scenes were filmed on several stages with large physical sets. Joe Kucan, the original Kane, returned to his role.",
+          "sources": [
+            {
+              "label": "H'wood cast join 'C&C 3' game for EA – The Hollywood Reporter",
+              "url": "https://www.hollywoodreporter.com/business/business-news/hwood-cast-join-campc-3-139810/"
+            },
+            {
+              "label": "EA Ships Command & Conquer 3 Tiberium Wars for the PC – Business Wire via Post-Gazette Markets",
+              "url": "https://markets.post-gazette.com/postgazette/news/read/1554993/ea_ships_command_&_conquer_3_tiberium_wars_for_the_pc"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "war-on-three-systems",
+      "title": "War on Three Systems",
+      "events": [
+        {
+          "id": "a-first-taste-of-2047",
+          "title": "A first taste of 2047",
+          "date": "2007-02-26",
+          "precision": "day",
+          "displayDate": "February 26, 2007",
+          "approximate": false,
+          "category": "release",
+          "featured": false,
+          "summary": "A month before release, a free PC demo let everybody try the new war.",
+          "body": "The demo held a tutorial, two campaign missions for GDI and one skirmish map. It was a download of more than a gigabyte. A bug let players call in one support power again and again without waiting, which gave them an endless supply of free vehicles.",
+          "sources": [
+            {
+              "label": "Demo announcement and ReadMe – Worthplaying",
+              "url": "https://worthplaying.com/article/2007/2/26/news/40082-command-conquer-tiberium-wars-x360pc-demo-available-now/"
+            },
+            {
+              "label": "Tiberium Wars demo – Command & Conquer Wiki",
+              "url": "https://cnc.fandom.com/wiki/Tiberium_Wars_demo"
+            },
+            {
+              "label": "Tiberium Wars demo download – Gamepressure",
+              "url": "https://www.gamepressure.com/download/command-conquer-3-tiberium-wars-demo/z8398d"
+            }
+          ]
+        },
+        {
+          "id": "kane-returns-to-the-pc",
+          "title": "Kane returns to the PC",
+          "date": "2007-03-26",
+          "precision": "day",
+          "displayDate": "March 26, 2007",
+          "approximate": false,
+          "category": "release",
+          "featured": true,
+          "summary": "Tiberium Wars shipped to American stores, with the worldwide release set for two days later.",
+          "body": "Players could lead GDI, follow Kane and Nod, or command the Scrin, an alien army new to the series as a playable side. EA also promoted a way to turn online battles into a spectator sport. Collectors could buy the Kane Edition. Its bonus DVD held a behind-the-scenes documentary, deleted scenes and bloopers.",
+          "sources": [
+            {
+              "label": "EA Ships Command & Conquer 3 Tiberium Wars for the PC – Business Wire via FinancialContent",
+              "url": "https://markets.financialcontent.com/stocks/news/read/1554993/ea_ships_command_&_conquer_3_tiberium_wars_for_the_pc"
+            },
+            {
+              "label": "EA Ships Command & Conquer 3 Tiberium Wars for the PC – Business Wire via Post-Gazette Markets",
+              "url": "https://markets.post-gazette.com/postgazette/news/read/1554993/ea_ships_command_&_conquer_3_tiberium_wars_for_the_pc"
+            }
+          ]
+        },
+        {
+          "id": "commanding-armies-from-the-sofa",
+          "title": "Commanding armies from the sofa",
+          "date": "2007-05-10",
+          "precision": "day",
+          "displayDate": "May 10, 2007",
+          "approximate": false,
+          "category": "platform_release",
+          "featured": false,
+          "summary": "The Xbox 360 version followed about six weeks after the PC game.",
+          "body": "Some shops had listed 8 May, but EA settled on 10 May for North America. Europe followed a day later. Engadget described it as EA's second attempt to bring a true real-time strategy game to a home console. A demo for the console's online store was promised as well.",
+          "sources": [
+            {
+              "label": "C&C3 conquers retail May 10th, demo soon – Engadget",
+              "url": "https://www.engadget.com/2007-04-11-candc3-conquers-retail-may-10th-demo-soon.html"
+            },
+            {
+              "label": "Command & Conquer 3: Tiberium Wars – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Command_&_Conquer_3:_Tiberium_Wars"
+            }
+          ]
+        },
+        {
+          "id": "tiberium-spreads-to-the-mac",
+          "title": "Tiberium spreads to the Mac",
+          "date": "2007-08-28",
+          "precision": "day",
+          "displayDate": "August 28, 2007",
+          "approximate": false,
+          "category": "platform_release",
+          "featured": false,
+          "summary": "Mac owners in North America got their own version at the end of the summer.",
+          "body": "The Mac version was handled by TransGaming and not by the original team in Los Angeles. It arrived five months after the PC release. With it, the game was out on three systems within half a year.",
+          "sources": [
+            {
+              "label": "Command & Conquer 3: Tiberium Wars – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Command_&_Conquer_3:_Tiberium_Wars"
+            },
+            {
+              "label": "Command & Conquer 3: Tiberium Wars – Command & Conquer Wiki",
+              "url": "https://cnc.fandom.com/wiki/Command_%26_Conquer_3:_Tiberium_Wars"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "balance-and-glory",
+      "title": "Balance and Glory",
+      "events": [
+        {
+          "id": "the-patch-that-slowed-the-gold-rush",
+          "title": "The patch that slowed the gold rush",
+          "date": "2007-10-24",
+          "precision": "day",
+          "displayDate": "October 24, 2007",
+          "approximate": false,
+          "category": "patch",
+          "featured": false,
+          "summary": "Patch 1.09 reworked the economy, strengthened artillery and added a four-player map.",
+          "body": "Harvesters now carried 42 percent less Tiberium per trip, so gathering took more thought. Several artillery units could shoot further, to make them more useful. The patch also fixed computer opponents of the cautious Turtle type, who had not been building their defences properly. The Command & Conquer Wiki lists 1.09 as the latest version of the game.",
+          "sources": [
+            {
+              "label": "Tiberium Wars Patch History – CNCNZ",
+              "url": "https://cncnz.com/features/technical-support-help-guides/command-conquer-3-tiberium-wars-v101-v109-patch-history/"
+            },
+            {
+              "label": "C&C 3: Tiberium Wars v1.09 English Patch – ModDB",
+              "url": "https://www.moddb.com/games/cc-tiberium-wars/downloads/cc-3-tiberium-wars-v109-english-patch"
+            },
+            {
+              "label": "Command & Conquer 3: Tiberium Wars – Command & Conquer Wiki",
+              "url": "https://cnc.fandom.com/wiki/Command_%26_Conquer_3:_Tiberium_Wars"
+            }
+          ]
+        },
+        {
+          "id": "the-year-s-best-selling-strategy-war",
+          "title": "The year's best-selling strategy war",
+          "date": null,
+          "precision": "unknown",
+          "displayDate": "Date unknown",
+          "approximate": false,
+          "category": "award",
+          "featured": true,
+          "summary": "EA later named Tiberium Wars the best-selling real-time strategy game on PC in 2007, and it won a major industry award.",
+          "body": "The Academy of Interactive Arts and Sciences gave it the prize for strategy or simulation game of the year. EA recalled both successes in a 2009 press release. Reviews had been favourable too. For a series whose next chapter had once been put on hold, it was a strong comeback.",
+          "sources": [
+            {
+              "label": "EA Los Angeles Announces the Development of Command & Conquer 4 – Electronic Arts",
+              "url": "https://s204.q4cdn.com/701424631/files/doc_news/2009/07/1/395215.pdf"
+            },
+            {
+              "label": "Command & Conquer 3: Tiberium Wars – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Command_%26_Conquer_3:_Tiberium_Wars"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kane-s-wrath",
+      "title": "Kane's Wrath",
+      "events": [
+        {
+          "id": "kane-gets-his-own-story",
+          "title": "Kane gets his own story",
+          "date": "2008-03",
+          "precision": "month",
+          "displayDate": "March 2008",
+          "approximate": false,
+          "category": "expansion",
+          "featured": true,
+          "summary": "One year after the main game, the expansion Kane's Wrath reached the PC.",
+          "body": "EA Los Angeles made it together with BreakAway Games. The story follows Kane as he builds Nod back into a superpower. It can be played without the original game. A Limited Edition bundled the two together, and every copy came with a code for the test version of another game.",
+          "sources": [
+            {
+              "label": "Command & Conquer 3: Kane's Wrath – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Command_%26_Conquer_3:_Kane%27s_Wrath"
+            },
+            {
+              "label": "Command & Conquer 3: Kane's Wrath – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Command_&_Conquer_3:_Kane's_Wrath"
+            }
+          ]
+        },
+        {
+          "id": "a-different-challenge-on-xbox",
+          "title": "A different challenge on Xbox",
+          "date": "2008-06-23",
+          "precision": "day",
+          "displayDate": "June 23, 2008",
+          "approximate": false,
+          "category": "platform_release",
+          "featured": false,
+          "summary": "Kane's Wrath came to the Xbox 360 with a mode that PC players never got.",
+          "body": "The console version dropped the Global Conquest mode of the PC release. In its place came Kane's Challenge, which was made only for the Xbox 360. The expansion can still be bought in the Xbox digital store and played on newer Xbox consoles.",
+          "sources": [
+            {
+              "label": "Kane's Wrath Release Information for Xbox 360 – GameFAQs",
+              "url": "https://gamefaqs.gamespot.com/xbox360/942785-command-and-conquer-3-kanes-wrath/data"
+            },
+            {
+              "label": "Command & Conquer 3: Kane's Wrath – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Command_%26_Conquer_3:_Kane%27s_Wrath"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-came-after",
+      "title": "What Came After",
+      "events": [
+        {
+          "id": "the-saga-is-promised-an-ending",
+          "title": "The saga is promised an ending",
+          "date": "2009-07-09",
+          "precision": "day",
+          "displayDate": "July 9, 2009",
+          "approximate": false,
+          "category": "announcement",
+          "featured": false,
+          "summary": "EA announced Command & Conquer 4, which would continue after Tiberium Wars and close Kane's story.",
+          "body": "The sequel is set in 2062, with Tiberium about to make the Earth uninhabitable. It replaced classic base building with mobile bases and player classes. When it came out in 2010, reviews were mixed because it had moved so far from the familiar way of playing. That left Tiberium Wars and its expansion as the last Tiberium games before that change of course.",
+          "sources": [
+            {
+              "label": "EA Los Angeles Announces the Development of Command & Conquer 4 – Electronic Arts",
+              "url": "https://s204.q4cdn.com/701424631/files/doc_news/2009/07/1/395215.pdf"
+            },
+            {
+              "label": "Command & Conquer – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Command_%26_Conquer"
+            }
+          ]
+        },
+        {
+          "id": "tiberium-wars-lands-on-steam",
+          "title": "Tiberium Wars lands on Steam",
+          "date": "2009-11-13",
+          "precision": "day",
+          "displayDate": "November 13, 2009",
+          "approximate": false,
+          "category": "platform_release",
+          "featured": false,
+          "summary": "More than two years after the boxed release, the game was listed on Steam.",
+          "body": "Steam's own series page has shown 13 November 2009 as the date for the game. A release database gives the same day for a worldwide PC release, and for Kane's Wrath as well. The store page itself now shows the original date of March 2007, so the later arrival is easy to miss.",
+          "sources": [
+            {
+              "label": "Command & Conquer franchise page – Steam",
+              "url": "https://store.steampowered.com/franchise/CandC"
+            },
+            {
+              "label": "Tiberium Wars release dates – VGTimes",
+              "url": "https://vgtimes.com/games/command-conquer-3-tiberium-wars/release-dates/"
+            },
+            {
+              "label": "Kane's Wrath release dates – VGTimes",
+              "url": "https://vgtimes.com/games/command-conquer-3-kanes-wrath/release-dates/"
+            },
+            {
+              "label": "Command & Conquer 3: Tiberium Wars store page – Steam",
+              "url": "https://store.steampowered.com/app/24790/Command__Conquer_3_Tiberium_Wars/?l=german"
+            }
+          ]
+        },
+        {
+          "id": "players-keep-drawing-new-battlefields",
+          "title": "Players keep drawing new battlefields",
+          "date": null,
+          "precision": "unknown",
+          "displayDate": "Date unknown",
+          "approximate": false,
+          "category": "community",
+          "featured": true,
+          "summary": "On Steam, the game now has a Workshop where players share maps they have made themselves.",
+          "body": "The Workshop page invites players to build maps with the included editor and shape the terrain as they like. The game is also sold there as part of the Command & Conquer Ultimate Collection. Its reputation has held up well. Of more than 8,700 Steam reviews, 89 percent were positive when the page was captured.",
+          "sources": [
+            {
+              "label": "Command & Conquer 3 Tiberium Wars Workshop – Steam Community",
+              "url": "https://steamcommunity.com/workshop/browse?appid=24790"
+            },
+            {
+              "label": "Command & Conquer 3 Tiberium Wars store page – Steam",
+              "url": "https://store.steampowered.com/app/24790/Command__Conquer_3_Tiberium_Wars/?l=greek"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

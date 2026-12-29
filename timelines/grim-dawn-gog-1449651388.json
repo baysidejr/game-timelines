@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "game": {
+    "title": "Grim Dawn",
+    "gog": [
+      "1449651388"
+    ]
+  },
+  "title": "Grim Dawn • From a closed studio to seven million sold",
+  "introduction": "When the studio behind Titan Quest closed, some of its people started again and asked their fans for help. This short history follows the game's Wikipedia page, the only page that could be opened for it.",
+  "chapters": [
+    {
+      "id": "after-iron-lore",
+      "title": "After Iron Lore",
+      "events": [
+        {
+          "id": "a-new-studio-from-an-old-one",
+          "title": "A new studio from an old one",
+          "date": "2008-02-18",
+          "precision": "day",
+          "displayDate": "February 18, 2008",
+          "approximate": false,
+          "category": "development",
+          "featured": true,
+          "summary": "Former members of Iron Lore Entertainment announced a new company, Crate Entertainment.",
+          "body": "Iron Lore had failed to find funding for its next project. On February 18, 2008, some of its former members announced that they had formed a company of their own. Nine days later, Crate said it would work as a contractor for Demiurge Studios. It was to lead art and design on one of that company's projects.",
+          "sources": [
+            {
+              "label": "Grim Dawn – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Grim_Dawn"
+            }
+          ]
+        },
+        {
+          "id": "the-game-that-came-before",
+          "title": "The game that came before",
+          "date": "2008-08-19",
+          "precision": "day",
+          "displayDate": "August 19, 2008",
+          "approximate": false,
+          "category": "development",
+          "featured": false,
+          "summary": "Crate acquired Black Legion, a project Iron Lore had left unfinished.",
+          "body": "Iron Lore had shown Black Legion to publishers in late 2007 and drawn real interest, but the studio did not last long enough to sign a deal. Crate bought the rights and hoped to build on that interest. Then the recession hit, and publishers passed on such a large project from the studio.",
+          "sources": [
+            {
+              "label": "Grim Dawn – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Grim_Dawn"
+            }
+          ]
+        },
+        {
+          "id": "the-titan-quest-engine-comes-along",
+          "title": "The Titan Quest engine comes along",
+          "date": "2009-07-27",
+          "precision": "day",
+          "displayDate": "July 27, 2009",
+          "approximate": false,
+          "category": "development",
+          "featured": false,
+          "summary": "Crate announced that it had licensed the Titan Quest engine from Iron Lore.",
+          "body": "The engine gave the new studio a working base for an action role-playing game. Grim Dawn went on to build upon Titan Quest's systems. It added improved physics, changing weather, a camera that can be turned, factions and a completely redesigned quest system.",
+          "sources": [
+            {
+              "label": "Grim Dawn – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Grim_Dawn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paid-for-by-the-fans",
+      "title": "Paid for by the fans",
+      "events": [
+        {
+          "id": "grim-dawn-gets-its-name",
+          "title": "Grim Dawn gets its name",
+          "date": "2010-01-21",
+          "precision": "day",
+          "displayDate": "January 21, 2010",
+          "approximate": false,
+          "category": "announcement",
+          "featured": true,
+          "summary": "Crate announced that it was developing Grim Dawn.",
+          "body": "The studio gave away few details at first. It described a dark fictional world loosely based on the Victorian era. In the finished game that world is called Cairn, where a war between otherworldly powers has brought humanity close to extinction.",
+          "sources": [
+            {
+              "label": "Grim Dawn – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Grim_Dawn"
+            }
+          ]
+        },
+        {
+          "id": "fans-ask-where-to-send-money",
+          "title": "Fans ask where to send money",
+          "date": "2010",
+          "precision": "year",
+          "displayDate": "Around 2010",
+          "approximate": true,
+          "category": "community",
+          "featured": false,
+          "summary": "After emails from fans who wanted to donate, Crate opened a pre-order page.",
+          "body": "The page gave supporters an official way to contribute to the unfinished game. About two weeks later, Crate said that the website GameBanshee and one of the authors of the web comic Penny Arcade had also given support. Crate's manager Arthur Bruno made clear that this covered only a very small part of the budget.",
+          "sources": [
+            {
+              "label": "Grim Dawn – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Grim_Dawn"
+            }
+          ]
+        },
+        {
+          "id": "halfway-there-in-four-days",
+          "title": "Halfway there in four days",
+          "date": "2012-04-17",
+          "precision": "day",
+          "displayDate": "April 17, 2012",
+          "approximate": false,
+          "category": "community",
+          "featured": true,
+          "summary": "Crate took Grim Dawn to Kickstarter and ended with nearly twice what it had asked for.",
+          "body": "The campaign opened on April 17, 2012, with a goal of 280,000 dollars. Half of that was pledged within four days. By the end, backers had put in 537,515 dollars.",
+          "sources": [
+            {
+              "label": "Grim Dawn – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Grim_Dawn"
+            }
+          ]
+        },
+        {
+          "id": "the-first-steps-into-cairn",
+          "title": "The first steps into Cairn",
+          "date": "2013-05",
+          "precision": "month",
+          "displayDate": "May 2013",
+          "approximate": false,
+          "category": "release",
+          "featured": false,
+          "summary": "An alpha version, known as Build 8, let supporters play the unfinished game.",
+          "body": "The alpha came out in the middle of May 2013, about a year after the Kickstarter campaign. Players could now try the game while it was still being made. The full release was still nearly three years away.",
+          "sources": [
+            {
+              "label": "Grim Dawn – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Grim_Dawn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "out-at-last",
+      "title": "Out at last",
+      "events": [
+        {
+          "id": "dawn-breaks-on-windows",
+          "title": "Dawn breaks on Windows",
+          "date": "2016-02-25",
+          "precision": "day",
+          "displayDate": "February 25, 2016",
+          "approximate": false,
+          "category": "release",
+          "featured": true,
+          "summary": "Grim Dawn left its test phase and came out in full for Windows.",
+          "body": "Version 1.0 arrived six years after the game was announced, and Crate published it itself. The base game had six classes, and each character could combine two of them. Up to four people could play together, with monsters growing tougher and loot more plentiful as the party grew.",
+          "sources": [
+            {
+              "label": "Grim Dawn – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Grim_Dawn"
+            }
+          ]
+        },
+        {
+          "id": "critics-stay-up-late",
+          "title": "Critics stay up late",
+          "date": "2016-03",
+          "precision": "month",
+          "displayDate": "Around March 2016",
+          "approximate": true,
+          "category": "other",
+          "featured": false,
+          "summary": "Reviews in March and April 2016 were generally favorable.",
+          "body": "IGN gave the game 8.7 out of 10, PC Gamer 83 out of 100 and GameSpot 8 out of 10. PC Gamer's Leif Johnson found its old-fashioned style both a strength and a limit, and missed the randomized levels of Diablo III. He still thought no recent rival offered classic hack-and-slash play so purely. The Windows version stands at 83 out of 100 on Metacritic.",
+          "sources": [
+            {
+              "label": "Grim Dawn – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Grim_Dawn"
+            }
+          ]
+        },
+        {
+          "id": "into-the-crucible",
+          "title": "Into the Crucible",
+          "date": "2016-08-03",
+          "precision": "day",
+          "displayDate": "August 3, 2016",
+          "approximate": false,
+          "category": "expansion",
+          "featured": false,
+          "summary": "The Crucible added a new game mode as downloadable content.",
+          "body": "It came out a little over five months after the full release. By May 2017, this add-on alone had sold more than 200,000 copies.",
+          "sources": [
+            {
+              "label": "Grim Dawn – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Grim_Dawn"
+            }
+          ]
+        },
+        {
+          "id": "one-million-copies",
+          "title": "One million copies",
+          "date": "2017-05",
+          "precision": "month",
+          "displayDate": "Around May 2017",
+          "approximate": true,
+          "category": "other",
+          "featured": false,
+          "summary": "By May 2017, Grim Dawn had sold over a million copies worldwide.",
+          "body": "The game reached that mark a little more than a year after its full release. Years earlier, publishers had turned down the studio's large project, and Crate had turned to its fans for money.",
+          "sources": [
+            {
+              "label": "Grim Dawn – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Grim_Dawn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-world-that-kept-growing",
+      "title": "A world that kept growing",
+      "events": [
+        {
+          "id": "the-road-to-malmouth",
+          "title": "The road to Malmouth",
+          "date": "2017-10-11",
+          "precision": "day",
+          "displayDate": "October 11, 2017",
+          "approximate": false,
+          "category": "expansion",
+          "featured": true,
+          "summary": "Ashes of Malmouth, the first expansion, came out with two new classes.",
+          "body": "The Inquisitor and the Necromancer joined the six classes of the base game. Because every character can combine two classes, each newcomer opened up many new pairings.",
+          "sources": [
+            {
+              "label": "Grim Dawn – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Grim_Dawn"
+            }
+          ]
+        },
+        {
+          "id": "the-forgotten-gods-awaken",
+          "title": "The Forgotten Gods awaken",
+          "date": "2019-03-27",
+          "precision": "day",
+          "displayDate": "March 27, 2019",
+          "approximate": false,
+          "category": "expansion",
+          "featured": false,
+          "summary": "The second expansion, Forgotten Gods, brought the Oathkeeper class.",
+          "body": "The Oathkeeper was the ninth class in the game. In April 2019, Crate said the expansion had sold more than 100,000 copies. Together, the game and its add-ons had by then passed three million units.",
+          "sources": [
+            {
+              "label": "Grim Dawn – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Grim_Dawn"
+            }
+          ]
+        },
+        {
+          "id": "from-the-desk-to-the-console",
+          "title": "From the desk to the console",
+          "date": "2021-12-03",
+          "precision": "day",
+          "displayDate": "December 3, 2021",
+          "approximate": false,
+          "category": "platform_release",
+          "featured": false,
+          "summary": "Grim Dawn reached the Xbox One as the Definitive Edition.",
+          "body": "The console version came nearly six years after the Windows release. It included all the earlier expansions and downloadable content. Critics liked it, and it stands at 86 out of 100 on Metacritic, slightly above the Windows version.",
+          "sources": [
+            {
+              "label": "Grim Dawn – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Grim_Dawn"
+            }
+          ]
+        },
+        {
+          "id": "seven-million-on-its-sixth-birthday",
+          "title": "Seven million on its sixth birthday",
+          "date": "2022-02",
+          "precision": "month",
+          "displayDate": "February 2022",
+          "approximate": false,
+          "category": "other",
+          "featured": false,
+          "summary": "Crate announced that the game and its add-ons had sold seven million units.",
+          "body": "The news came in February 2022, as the studio marked six years since the full release. The figure counts the base game and its downloadable content together. In May 2020, one of the designers had put the total at close to five million.",
+          "sources": [
+            {
+              "label": "Grim Dawn – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Grim_Dawn"
+            }
+          ]
+        },
+        {
+          "id": "a-third-expansion-ten-years-on",
+          "title": "A third expansion, ten years on",
+          "date": "2026-07-23",
+          "precision": "day",
+          "displayDate": "July 23, 2026",
+          "approximate": false,
+          "category": "expansion",
+          "featured": true,
+          "summary": "Fangs of Asterkarn came out more than ten years after the game itself.",
+          "body": "Crate had announced the expansion on August 29, 2023, almost three years earlier. It added the Berserker, the tenth class in the game. It also brought an Ascendant mode, which makes enemies far stronger on the highest difficulty.",
+          "sources": [
+            {
+              "label": "Grim Dawn – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Grim_Dawn"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
