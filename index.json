@@ -14,6 +14,26 @@
       "sha256": "fcdc854d5db6a02614ec071a18765a1475eeb243808e174e25ffc67e14a7117a"
     },
     {
+      "file": "timelines/command-conquer-3-kane-s-wrath-steam-24810.json",
+      "title": "Command & Conquer 3: Kane's Wrath™",
+      "gog": [],
+      "steam": [
+        "24810"
+      ],
+      "events": 15,
+      "sha256": "f4ea0b93f216e4f97f5a4d33e330078d2e59f8d3da35640ca95309e9b140aad4"
+    },
+    {
+      "file": "timelines/command-conquer-3-tiberium-wars-steam-24790.json",
+      "title": "Command & Conquer 3: Tiberium Wars™",
+      "gog": [],
+      "steam": [
+        "24790"
+      ],
+      "events": 15,
+      "sha256": "77c7979d705081fcad3a4a15a9011c378c7cc0217ae2bae9db92442dfe890fb5"
+    },
+    {
       "file": "timelines/doom-3-gog-1492054092.json",
       "title": "DOOM 3",
       "gog": [
@@ -22,6 +42,56 @@
       "steam": [],
       "events": 16,
       "sha256": "929d3c74f19a632cfaf9a92e6edc2fd74d10afb440191de60de7efafe0df3967"
+    },
+    {
+      "file": "timelines/grim-dawn-gog-1449651388.json",
+      "title": "Grim Dawn",
+      "gog": [
+        "1449651388"
+      ],
+      "steam": [],
+      "events": 16,
+      "sha256": "15631adc9e0a56a607eb1f49ce2efb6fd5c4a88c5738d267ab93ed5bd7baa5f8"
+    },
+    {
+      "file": "timelines/guild-wars-2-steam-1284210.json",
+      "title": "Guild Wars 2®",
+      "gog": [],
+      "steam": [
+        "1284210"
+      ],
+      "events": 16,
+      "sha256": "a02550d842e4eb872fbcb0560b2d29e9bde7e3cace773e0c0fb4df67b192e698"
+    },
+    {
+      "file": "timelines/guild-wars-reforged-steam-29720.json",
+      "title": "Guild Wars® Reforged",
+      "gog": [],
+      "steam": [
+        "29720"
+      ],
+      "events": 16,
+      "sha256": "b77ed44f3ef7f9acfbb035627e097c5ddaa9067ac6fa7b60f73a02ac2a4825b8"
+    },
+    {
+      "file": "timelines/level-devil-steam-3242750.json",
+      "title": "Level Devil",
+      "gog": [],
+      "steam": [
+        "3242750"
+      ],
+      "events": 15,
+      "sha256": "325a4e0fb1f555799218f572cbeb7e75d32bce1535434108626caaf35a71c650"
+    },
+    {
+      "file": "timelines/oasis-driver-for-windows-mixed-reality-steam-3824490.json",
+      "title": "Oasis Driver for Windows Mixed Reality",
+      "gog": [],
+      "steam": [
+        "3824490"
+      ],
+      "events": 15,
+      "sha256": "3c6fb61ed60b2b13189ca6ac9a86c2746db9c73965db0b5d10d83cb94d30cab1"
     },
     {
       "file": "timelines/titan-quest-anniversary-edition-gog-1196955511.json",
