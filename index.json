@@ -14,6 +14,16 @@
       "sha256": "fcdc854d5db6a02614ec071a18765a1475eeb243808e174e25ffc67e14a7117a"
     },
     {
+      "file": "timelines/doom-3-gog-1492054092.json",
+      "title": "DOOM 3",
+      "gog": [
+        "1492054092"
+      ],
+      "steam": [],
+      "events": 16,
+      "sha256": "929d3c74f19a632cfaf9a92e6edc2fd74d10afb440191de60de7efafe0df3967"
+    },
+    {
       "file": "timelines/titan-quest-anniversary-edition-gog-1196955511.json",
       "title": "Titan Quest - Anniversary Edition",
       "gog": [
