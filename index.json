@@ -12,6 +12,16 @@
       ],
       "events": 9,
       "sha256": "fcdc854d5db6a02614ec071a18765a1475eeb243808e174e25ffc67e14a7117a"
+    },
+    {
+      "file": "timelines/titan-quest-anniversary-edition-gog-1196955511.json",
+      "title": "Titan Quest - Anniversary Edition",
+      "gog": [
+        "1196955511"
+      ],
+      "steam": [],
+      "events": 16,
+      "sha256": "e948a8018d7f601ed105d42f5b8f8dab0cf291acd84a22ad3c9d8be292790f01"
     }
   ]
 }
