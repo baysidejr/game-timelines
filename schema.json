@@ -1,0 +1,287 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "A shared game timeline, version 1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "game",
+    "title",
+    "introduction",
+    "chapters"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "game": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title"
+      ],
+      "anyOf": [
+        {
+          "required": [
+            "gog"
+          ]
+        },
+        {
+          "required": [
+            "steam"
+          ]
+        }
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "gog": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 20,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9]{1,20}$"
+          },
+          "description": "Product IDs at GOG"
+        },
+        "steam": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 20,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[0-9]{1,20}$"
+          },
+          "description": "App IDs at Steam"
+        }
+      }
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 150
+    },
+    "introduction": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000
+    },
+    "chapters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64,
+            "pattern": "^[a-z][a-z0-9-]*$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 120
+          },
+          "events": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 64,
+                  "pattern": "^[a-z][a-z0-9-]*$"
+                },
+                "title": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 200
+                },
+                "date": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "precision": {
+                  "enum": [
+                    "unknown",
+                    "year",
+                    "month",
+                    "day"
+                  ]
+                },
+                "displayDate": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 80
+                },
+                "approximate": {
+                  "type": "boolean"
+                },
+                "category": {
+                  "enum": [
+                    "development",
+                    "announcement",
+                    "release",
+                    "platform_release",
+                    "preservation",
+                    "drm_free_milestone",
+                    "remaster",
+                    "expansion",
+                    "patch",
+                    "community",
+                    "trailer",
+                    "award",
+                    "cancellation",
+                    "other"
+                  ]
+                },
+                "featured": {
+                  "type": "boolean"
+                },
+                "summary": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 1000
+                },
+                "body": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 10000
+                },
+                "sources": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "label": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 200
+                      },
+                      "url": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 2048,
+                        "pattern": "^https://[^\\s/@]+(?:[/?#][^\\s]*)?$",
+                        "format": "uri"
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "label",
+                      "url"
+                    ]
+                  },
+                  "minItems": 1,
+                  "maxItems": 24
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "title",
+                "date",
+                "precision",
+                "displayDate",
+                "approximate",
+                "category",
+                "featured",
+                "summary",
+                "body",
+                "sources"
+              ],
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "precision": {
+                        "const": "unknown"
+                      }
+                    }
+                  },
+                  "then": {
+                    "properties": {
+                      "date": {
+                        "type": "null"
+                      }
+                    }
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "precision": {
+                        "const": "year"
+                      }
+                    }
+                  },
+                  "then": {
+                    "properties": {
+                      "date": {
+                        "type": "string",
+                        "pattern": "^[0-9]{4}$"
+                      }
+                    }
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "precision": {
+                        "const": "month"
+                      }
+                    }
+                  },
+                  "then": {
+                    "properties": {
+                      "date": {
+                        "type": "string",
+                        "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+                      }
+                    }
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "precision": {
+                        "const": "day"
+                      }
+                    }
+                  },
+                  "then": {
+                    "properties": {
+                      "date": {
+                        "type": "string",
+                        "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            "minItems": 1,
+            "maxItems": 200
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "events"
+        ]
+      },
+      "minItems": 1,
+      "maxItems": 40
+    }
+  }
+}

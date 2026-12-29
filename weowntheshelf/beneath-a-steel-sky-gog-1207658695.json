@@ -1,0 +1,172 @@
+{
+  "title": "Beneath a Steel Sky • The road back to Union City",
+  "introduction": "A stack of drawings, a fax and a broken save file each tell part of the story of how Robert Foster kept finding his way back to players.",
+  "chapters": [
+    {
+      "id": "drawing-the-city",
+      "title": "Drawing the city",
+      "sortOrder": 0
+    },
+    {
+      "id": "keeping-it-playable",
+      "title": "Keeping it playable",
+      "sortOrder": 1
+    },
+    {
+      "id": "new-ways-in",
+      "title": "New ways in",
+      "sortOrder": 2
+    },
+    {
+      "id": "return-to-union-city",
+      "title": "Return to Union City",
+      "sortOrder": 3
+    }
+  ],
+  "events": [
+    {
+      "stableId": "paper-to-pixels",
+      "chapterId": "drawing-the-city",
+      "date": "1993-10",
+      "datePrecision": "month",
+      "displayDate": "October 1993",
+      "isApproximate": false,
+      "title": "Count the doors first",
+      "summary": "An Amiga Power preview revealed how a comic artist built rooms for an adventure game.",
+      "body": "Revolution told Dave Gibbons how many windows and doors each location needed. Gibbons delivered roughly 75 drawings in black and white. The team made copies, painted them and scanned the results. Even a doorway in the finished picture had a job to do.",
+      "category": "development",
+      "externalUrl": "https://worldofstuart.excellentcontent.com/ap27th/Amiga%20Power%20Issue%2030%20%28Oct%201993%29.pdf#page=26",
+      "sourceLabel": "Amiga Power, issue 30, page 26 • Interview with Charles Cecil",
+      "isFeatured": false,
+      "sortOrder": 0
+    },
+    {
+      "stableId": "original-release",
+      "chapterId": "drawing-the-city",
+      "date": "1994",
+      "datePrecision": "year",
+      "displayDate": "1994",
+      "isApproximate": false,
+      "title": "Foster reaches Union City",
+      "summary": "Revolution released Beneath a Steel Sky. Its Amiga version filled 15 disks.",
+      "body": "After escaping his captors, Robert Foster has one familiar thing to hold on to. It is the circuit board that carries his robot friend Joey. On the Amiga, the artists had just 32 colors to make the city around them feel alive.\n\nMore sources:\nRevolution Software • Beneath a Steel Sky Hits Steam, July 27, 2020: https://steamcommunity.com/app/1146310/allnews/\nGamesBeat • Dave Gibbons and Charles Cecil on the Amiga palette: https://gamesbeat.com/beyond-a-steel-skys-dave-gibbons-and-charles-cecil-explain-why-this-sequel-is-27-years-late/",
+      "category": "release",
+      "externalUrl": "https://revolution.co.uk/games_catalog/beneath-a-steel-sky/",
+      "sourceLabel": "Revolution Software • Original game and release history",
+      "isFeatured": false,
+      "sortOrder": 1
+    },
+    {
+      "stableId": "sequel-by-fax",
+      "chapterId": "drawing-the-city",
+      "date": "1995",
+      "datePrecision": "year",
+      "displayDate": "1995",
+      "isApproximate": false,
+      "title": "A sequel arrives by fax",
+      "summary": "Gibbons sent Charles Cecil ideas for a second adventure.",
+      "body": "Years later, Cecil recalled the fax during a joint interview with Gibbons. The pair were already imagining another visit to Union City a year after the first game came out. Players would wait a quarter of a century to make that trip.",
+      "category": "development",
+      "externalUrl": "https://gamesbeat.com/beyond-a-steel-skys-dave-gibbons-and-charles-cecil-explain-why-this-sequel-is-27-years-late/",
+      "sourceLabel": "GamesBeat • Cecil and Gibbons recall the 1995 fax",
+      "isFeatured": false,
+      "sortOrder": 2
+    },
+    {
+      "stableId": "freeware",
+      "chapterId": "keeping-it-playable",
+      "date": "2003-08-02",
+      "datePrecision": "day",
+      "displayDate": "August 2, 2003",
+      "isApproximate": false,
+      "title": "Two editions go free",
+      "summary": "With Revolution’s permission, ScummVM offered both the floppy and CD editions as freeware.",
+      "body": "Revolution gave the ScummVM team the original assembly code. Version 0.5.0 could now run the game. Players could choose the small floppy download or a much larger CD package that let them hear the characters speak.",
+      "category": "preservation",
+      "externalUrl": "https://www.scummvm.org/news/20030802/",
+      "sourceLabel": "ScummVM • Version 0.5.0 and the freeware announcement",
+      "isFeatured": true,
+      "sortOrder": 3
+    },
+    {
+      "stableId": "frozen-saves",
+      "chapterId": "keeping-it-playable",
+      "date": "2003-08",
+      "datePrecision": "month",
+      "displayDate": "August 2003",
+      "isApproximate": false,
+      "title": "What good is a save that freezes?",
+      "summary": "ScummVM rewrote the way it saved the game within days of the freeware announcement.",
+      "body": "Some saves from version 0.5.0 left players stuck when they loaded them. The new code in 0.5.1 could still read older saves, though the team warned that players who kept hitting trouble might have to start over.\n\nMore sources:\nScummVM • Release notes for 0.5.1: https://docs.scummvm.org/en/v2026.3.0/help/release.html",
+      "category": "preservation",
+      "externalUrl": "https://www.scummvm.org/news/20030808/",
+      "sourceLabel": "ScummVM • Version 0.5.1 announcement",
+      "isFeatured": false,
+      "sortOrder": 4
+    },
+    {
+      "stableId": "gog-arrival",
+      "chapterId": "new-ways-in",
+      "date": "2008-12-18",
+      "datePrecision": "day",
+      "displayDate": "December 18, 2008",
+      "isApproximate": false,
+      "title": "A double bill on GOG",
+      "summary": "GOG offered two Revolution adventures to its users for free.",
+      "body": "Beneath a Steel Sky shared the announcement with Lure of the Temptress. Anyone browsing the pair could trade the machinery of Union City for the sorcery of Revolution’s earlier adventure.",
+      "category": "platform_release",
+      "externalUrl": "https://www.gog.com/forum/general_archive/free_games_beneath_a_steel_sky_and_lure_of_the_temptress/post11",
+      "sourceLabel": "GOG.com • Free games announcement, first post on page 1",
+      "isFeatured": true,
+      "sortOrder": 5
+    },
+    {
+      "stableId": "mobile-remaster",
+      "chapterId": "new-ways-in",
+      "date": "2009",
+      "datePrecision": "year",
+      "displayDate": "2009",
+      "isApproximate": false,
+      "title": "Union City in a pocket",
+      "summary": "Revolution brought a remastered edition to the iPhone.",
+      "body": "Gibbons returned with new animated sequences. The mobile edition also refreshed the voices and music. A player stranded halfway through a puzzle could ask for a hint tailored to that point in the story.\n\nMore sources:\nApple App Store • Revolution’s description and version history: https://apps.apple.com/us/app/beneath-a-steel-sky/id331733638",
+      "category": "remaster",
+      "externalUrl": "https://revolution.co.uk/games_catalog/beneath-a-steel-sky/",
+      "sourceLabel": "Revolution Software • Mobile release year",
+      "isFeatured": true,
+      "sortOrder": 6
+    },
+    {
+      "stableId": "sequel-on-steam",
+      "chapterId": "return-to-union-city",
+      "date": "2020-07-16",
+      "datePrecision": "day",
+      "displayDate": "July 16, 2020",
+      "isApproximate": false,
+      "title": "The sequel gets to Steam first",
+      "summary": "Beyond a Steel Sky arrived on Steam with a three-dimensional Union City.",
+      "body": "This time Foster follows the trail of a missing child. Cecil and Gibbons bring him back to a city that looks almost idyllic. The question for the player is what it takes to keep it that way.",
+      "category": "other",
+      "externalUrl": "https://store.steampowered.com/app/1146310/Beyond_a_Steel_Sky",
+      "sourceLabel": "Revolution Software on Steam • Beyond a Steel Sky",
+      "isFeatured": false,
+      "sortOrder": 7
+    },
+    {
+      "stableId": "original-on-steam",
+      "chapterId": "return-to-union-city",
+      "date": "2020-07-27",
+      "datePrecision": "day",
+      "displayDate": "July 27, 2020",
+      "isApproximate": false,
+      "title": "Eleven days later, the original",
+      "summary": "Revolution announced the first appearance of Beneath a Steel Sky on Steam.",
+      "body": "The studio credited the response to the sequel. Someone who met Foster in 3D could now go back to the hand-painted rooms and see which details of the city survived the jump.\n\nMore sources:\nSteam • Original game listing: https://store.steampowered.com/app/1368340/",
+      "category": "platform_release",
+      "externalUrl": "https://steamcommunity.com/app/1146310/allnews/",
+      "sourceLabel": "Revolution Software • Beneath a Steel Sky Hits Steam, July 27, 2020",
+      "isFeatured": false,
+      "sortOrder": 8
+    }
+  ]
+}

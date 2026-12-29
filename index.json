@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "timelines": [
+    {
+      "file": "timelines/beneath-a-steel-sky-gog-1207658695.json",
+      "title": "Beneath a Steel Sky",
+      "gog": [
+        "1207658695"
+      ],
+      "steam": [
+        "1368340"
+      ],
+      "events": 9,
+      "sha256": "fcdc854d5db6a02614ec071a18765a1475eeb243808e174e25ffc67e14a7117a"
+    }
+  ]
+}

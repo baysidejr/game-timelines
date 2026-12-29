@@ -1,0 +1,39 @@
+name: Timelines
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions: {}
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install jsonschema==4.23.0
+      - run: python tools/build.py --check
+  index:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    concurrency: index
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install jsonschema==4.23.0
+      - run: python tools/build.py
+      - name: Keep the new index
+        run: |
+          git add index.json weowntheshelf
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update the index"
+          git pull --rebase
+          git push
