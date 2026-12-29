@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 1,
+  "game": {
+    "title": "DOOM 3",
+    "gog": [
+      "1492054092"
+    ]
+  },
+  "title": "DOOM 3 • The remake that began with an ultimatum",
+  "introduction": "Doom 3 began as an argument inside its own studio and was first shown in public on an Apple stage in Tokyo. It went on to become id Software's best-selling game up to that time.",
+  "chapters": [
+    {
+      "id": "a-fight-to-go-back-to-mars",
+      "title": "A fight to go back to Mars",
+      "events": [
+        {
+          "id": "let-us-remake-doom-or-fire-us",
+          "title": "Let us remake Doom, or fire us",
+          "date": "2000-06",
+          "precision": "month",
+          "displayDate": "June 2000",
+          "approximate": false,
+          "category": "development",
+          "featured": true,
+          "summary": "John Carmack announced a new Doom after staff forced the hand of two of the studio's owners.",
+          "body": "In June 2000, id Software's engine designer John Carmack posted a company plan announcing a remake of Doom with new technology. It revealed a dispute: co-owners Kevin Cloud and Adrian Carmack felt the studio returned to its old ideas too often. Employees who wanted the remake told the two to allow it or fire them. The owners gave way, but the artist Paul Steed, one of the instigators, was fired in retaliation.",
+          "sources": [
+            {
+              "label": "Doom 3 – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Doom_3"
+            },
+            {
+              "label": "Doom 3 – The Doom Wiki at DoomWiki.org",
+              "url": "https://doomwiki.org/wiki/Doom_3"
+            }
+          ]
+        },
+        {
+          "id": "a-small-team-starts-work",
+          "title": "A small team starts work",
+          "date": "2000",
+          "precision": "year",
+          "displayDate": "Around 2000",
+          "approximate": true,
+          "category": "development",
+          "featured": false,
+          "summary": "Development began in late 2000, with a team of little more than twenty people.",
+          "body": "Work started right after id Software finished Quake III: Team Arena. The game was made by 20 to 22 people. Its budget was 10 million dollars, though Carmack estimated in 2004 that the total cost had reached as much as 14 million. The team wanted more story than in its earlier games, and Matthew J. Costello worked on the script.",
+          "sources": [
+            {
+              "label": "Doom 3 – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Doom_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shown-leaked-and-delayed",
+      "title": "Shown, leaked and delayed",
+      "events": [
+        {
+          "id": "steve-jobs-brings-doom-to-tokyo",
+          "title": "Steve Jobs brings Doom to Tokyo",
+          "date": "2001-02",
+          "precision": "month",
+          "displayDate": "February 2001",
+          "approximate": false,
+          "category": "announcement",
+          "featured": true,
+          "summary": "The public first saw the new Doom at an Apple show, running on a new graphics card.",
+          "body": "At Macworld in Tokyo, Apple's chief Steve Jobs presented Nvidia's GeForce 3 and called John Carmack to the stage. Carmack used the card to show what the next Doom could do. The finished game was still more than three years away. When it did arrive, it did not run especially well on that same card.",
+          "sources": [
+            {
+              "label": "The Nvidia GeForce3 launched 25 years ago – Tom's Hardware",
+              "url": "https://www.tomshardware.com/pc-components/gpus/the-geforce3-launched-25-years-ago-underappreciated-at-launch-its-impact-shaped-the-industry"
+            },
+            {
+              "label": "GeForce3/Doom 3 Presentation – FilePlanet",
+              "url": "https://www.fileplanet.com/archive/p-22511/GeForce3-Doom-3-Presentation"
+            },
+            {
+              "label": "Doom 3 – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Doom_3"
+            }
+          ]
+        },
+        {
+          "id": "fifteen-minutes-of-horror-at-e3",
+          "title": "Fifteen minutes of horror at E3",
+          "date": "2002",
+          "precision": "year",
+          "displayDate": "2002",
+          "approximate": false,
+          "category": "trailer",
+          "featured": false,
+          "summary": "A demo in a small theater won the game five awards at the E3 trade show.",
+          "body": "Visitors to E3 2002 watched about fifteen minutes of the game, running on an ATI Radeon 9700. A guard was turned into a zombie, and a demon fed on a corpse in a bathroom. At the end, a Hell knight tore off the player's head. Doom 3 left the show with five awards.",
+          "sources": [
+            {
+              "label": "Doom 3 – The Doom Wiki at DoomWiki.org",
+              "url": "https://doomwiki.org/wiki/Doom_3"
+            },
+            {
+              "label": "Doom 3 – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Doom_3"
+            }
+          ]
+        },
+        {
+          "id": "an-unfinished-doom-escapes",
+          "title": "An unfinished Doom escapes",
+          "date": "2002",
+          "precision": "year",
+          "displayDate": "Around 2002",
+          "approximate": true,
+          "category": "other",
+          "featured": false,
+          "summary": "Late in 2002, a development version of the game leaked onto the internet.",
+          "body": "The leak was traced to two employees of the graphics card maker ATI. Players could now get hold of a version that was never meant for them. The real game was still far off. After a new trailer at E3 2003, id Software said it would not be ready for that year's holiday season.",
+          "sources": [
+            {
+              "label": "Doom 3 – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Doom_3"
+            }
+          ]
+        },
+        {
+          "id": "the-rock-star-who-left-no-sound-behind",
+          "title": "The rock star who left no sound behind",
+          "date": null,
+          "precision": "unknown",
+          "displayDate": "Date unknown",
+          "approximate": false,
+          "category": "development",
+          "featured": false,
+          "summary": "Trent Reznor of Nine Inch Nails worked on the sound, but none of it is in the finished game.",
+          "body": "Reznor had already scored Quake for id Software and was a fan of Doom. An early version of the new game was made with his sounds, but the two sides never reached a final agreement. Studio head Todd Hollenshead later pointed to the time the job would take and what the studio could afford. Former Nine Inch Nails drummer Chris Vrenna produced the music instead, and his bandmate Clint Walsh composed the theme.",
+          "sources": [
+            {
+              "label": "Doom 3 – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Doom_3"
+            },
+            {
+              "label": "Doom 3 – The Doom Wiki at DoomWiki.org",
+              "url": "https://doomwiki.org/wiki/Doom_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "into-the-dark",
+      "title": "Into the dark",
+      "events": [
+        {
+          "id": "a-patent-on-shadows",
+          "title": "A patent on shadows",
+          "date": "2004-07",
+          "precision": "month",
+          "displayDate": "Around July 2004",
+          "approximate": true,
+          "category": "development",
+          "featured": true,
+          "summary": "About a week before release, it emerged that a patent had shaped a deal over the game's sound.",
+          "body": "Doom 3 drew its shadows with a technique known as Carmack's Reverse. John Carmack had worked it out himself, but so had programmers at Creative Labs, and that company held a patent. To avoid a legal fight, id Software agreed to license Creative's sound technology. In return it was protected from lawsuits.",
+          "sources": [
+            {
+              "label": "Doom 3 – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Doom_3"
+            }
+          ]
+        },
+        {
+          "id": "midnight-on-mars",
+          "title": "Midnight on Mars",
+          "date": "2004-08-03",
+          "precision": "day",
+          "displayDate": "August 3, 2004",
+          "approximate": false,
+          "category": "release",
+          "featured": true,
+          "summary": "Doom 3 went on sale for Windows in North America, with some shops opening at midnight.",
+          "body": "Demand was so high that selected shops sold the game at midnight. Europe followed on August 13. Players found a slower, darker Doom, built on tension and on shadows calculated as they played. They could hold a flashlight or a gun, but not both, and that choice became the game's most argued-about idea.",
+          "sources": [
+            {
+              "label": "Doom 3 – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Doom_3"
+            },
+            {
+              "label": "Doom 3 – The Doom Wiki at DoomWiki.org",
+              "url": "https://doomwiki.org/wiki/Doom_3"
+            },
+            {
+              "label": "20 Years Ago, A Legendary Sci-Fi Shooter Got a Controversial Sequel – Inverse",
+              "url": "https://www.inverse.com/gaming/doom-3-anniversary-dead-space-id-software"
+            }
+          ]
+        },
+        {
+          "id": "critics-cheer-fans-argue",
+          "title": "Critics cheer, fans argue",
+          "date": "2004",
+          "precision": "year",
+          "displayDate": "2004",
+          "approximate": false,
+          "category": "award",
+          "featured": false,
+          "summary": "Reviewers admired the look and mood of the game but were less sure about the shooting.",
+          "body": "The PC version averages 87 out of 100 on Metacritic. GameSpot gave it a prize for the best graphics of 2004 on the technical side, and it was named Ultimate Game of the Year at the Golden Joystick Awards. Several critics found the fights repetitive and the enemies predictable. Many fans missed the speed of the older games.",
+          "sources": [
+            {
+              "label": "Doom 3 – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Doom_3"
+            },
+            {
+              "label": "20 Years Ago, A Legendary Sci-Fi Shooter Got a Controversial Sequel – Inverse",
+              "url": "https://www.inverse.com/gaming/doom-3-anniversary-dead-space-id-software"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-machines-and-a-new-nightmare",
+      "title": "New machines and a new nightmare",
+      "events": [
+        {
+          "id": "company-on-the-xbox",
+          "title": "Company on the Xbox",
+          "date": "2005",
+          "precision": "year",
+          "displayDate": "2005",
+          "approximate": false,
+          "category": "platform_release",
+          "featured": false,
+          "summary": "After Linux in October 2004, the game reached the Mac and the Xbox in spring 2005.",
+          "body": "Aspyr's Mac version came out in March 2005. Vicarious Visions helped make the Xbox version, which had less detailed graphics to suit the console. In exchange it let two players go through the horror together. IGN thought that mode alone justified the price.",
+          "sources": [
+            {
+              "label": "Doom 3 – The Doom Wiki at DoomWiki.org",
+              "url": "https://doomwiki.org/wiki/Doom_3"
+            },
+            {
+              "label": "Doom 3 – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Doom_3"
+            }
+          ]
+        },
+        {
+          "id": "evil-gets-a-second-chance",
+          "title": "Evil gets a second chance",
+          "date": "2005-04-04",
+          "precision": "day",
+          "displayDate": "April 4, 2005",
+          "approximate": false,
+          "category": "expansion",
+          "featured": false,
+          "summary": "The expansion Resurrection of Evil added twelve levels and three new weapons.",
+          "body": "Nerve Software, a regular partner of id Software, developed the expansion. Its story takes place two years after the main game. One of the new weapons lets the player play with the game's physics. Reviews were good, though not as warm as for Doom 3 itself, and an Xbox version followed in October 2005.",
+          "sources": [
+            {
+              "label": "Doom 3 – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Doom_3"
+            },
+            {
+              "label": "Doom 3 – The Doom Wiki at DoomWiki.org",
+              "url": "https://doomwiki.org/wiki/Doom_3"
+            }
+          ]
+        },
+        {
+          "id": "the-studio-s-biggest-seller",
+          "title": "The studio's biggest seller",
+          "date": "2007",
+          "precision": "year",
+          "displayDate": "Around 2007",
+          "approximate": true,
+          "category": "other",
+          "featured": false,
+          "summary": "By the start of 2007, more than 3.5 million copies had been sold worldwide.",
+          "body": "That made Doom 3 the most successful game id Software had released up to then. In the United States alone, the computer version had sold 760,000 copies by August 2006. A series of novels by Matthew J. Costello, who had worked on the game's story, followed in 2008.",
+          "sources": [
+            {
+              "label": "Doom 3 – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Doom_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-long-afterlife",
+      "title": "A long afterlife",
+      "events": [
+        {
+          "id": "the-code-is-set-free",
+          "title": "The code is set free",
+          "date": "2011-11-22",
+          "precision": "day",
+          "displayDate": "November 22, 2011",
+          "approximate": false,
+          "category": "preservation",
+          "featured": false,
+          "summary": "id Software published the game's source code for anyone to study and change.",
+          "body": "The old shadow patent was still a problem, so Carmack rewrote a small part of the code first. He said the fix took four new lines and two changed ones. The code then appeared on GitHub under an open-source license. The levels, art and sound were not included, but projects such as dhewm3 have since been built on the code.",
+          "sources": [
+            {
+              "label": "Doom 3 Source Code Released To Public – Game Developer",
+              "url": "https://www.gamedeveloper.com/programming/-em-doom-3-em-source-code-released-to-public"
+            },
+            {
+              "label": "Doom 3 source code – The Doom Wiki at DoomWiki.org",
+              "url": "https://doomwiki.org/wiki/Doom_3_source_code"
+            }
+          ]
+        },
+        {
+          "id": "the-marine-finally-gets-a-shoulder-lamp",
+          "title": "The marine finally gets a shoulder lamp",
+          "date": "2012-10-16",
+          "precision": "day",
+          "displayDate": "October 16, 2012",
+          "approximate": false,
+          "category": "remaster",
+          "featured": true,
+          "summary": "The BFG Edition let players hold a light and a gun at the same time.",
+          "body": "This new edition came out for PC, Xbox 360 and PlayStation 3. The flashlight was now fixed to the marine's armor, and ammunition and health were easier to find. It also included the first two Doom games, Resurrection of Evil and eight new levels called The Lost Mission. Reviews were mixed, and mods for the original game could not be loaded.",
+          "sources": [
+            {
+              "label": "Doom 3: BFG Edition – The Doom Wiki at DoomWiki.org",
+              "url": "https://doomwiki.org/wiki/Doom_3:_BFG_Edition"
+            },
+            {
+              "label": "The Lost Mission – The Doom Wiki at DoomWiki.org",
+              "url": "https://doomwiki.org/wiki/The_Lost_Mission"
+            },
+            {
+              "label": "Doom 3 – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Doom_3"
+            }
+          ]
+        },
+        {
+          "id": "consoles-again-then-a-headset",
+          "title": "Consoles again, then a headset",
+          "date": "2019-07-26",
+          "precision": "day",
+          "displayDate": "July 26, 2019",
+          "approximate": false,
+          "category": "platform_release",
+          "featured": false,
+          "summary": "Doom 3 came to Switch, PlayStation 4 and Xbox One, and later to virtual reality.",
+          "body": "The 2019 release was based on the BFG Edition but was simply called Doom 3. It left out multiplayer and the two classic Doom games. In March 2021 a VR Edition followed for PlayStation VR.",
+          "sources": [
+            {
+              "label": "Doom 3: BFG Edition – The Doom Wiki at DoomWiki.org",
+              "url": "https://doomwiki.org/wiki/Doom_3:_BFG_Edition"
+            },
+            {
+              "label": "Doom 3 – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Doom_3"
+            }
+          ]
+        },
+        {
+          "id": "old-and-new-share-one-shelf-on-gog",
+          "title": "Old and new share one shelf on GOG",
+          "date": "2022-08",
+          "precision": "month",
+          "displayDate": "August 2022",
+          "approximate": false,
+          "category": "drm_free_milestone",
+          "featured": true,
+          "summary": "GOG and Steam began selling the original game and the BFG Edition as a single item.",
+          "body": "In August 2022, id Software's older games were tidied up on both stores. The original Doom 3 and Resurrection of Evil were bundled with the BFG Edition, so one purchase covers both ways to play. The GOG release of the BFG Edition also stands apart from the other PC versions, because it does not need Steam to install or play.",
+          "sources": [
+            {
+              "label": "Doom 3 – The Doom Wiki at DoomWiki.org",
+              "url": "https://doomwiki.org/wiki/Doom_3"
+            },
+            {
+              "label": "Doom 3 – Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Doom_3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
